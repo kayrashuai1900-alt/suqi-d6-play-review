@@ -1,37 +1,150 @@
 #status {
     z-index: 2;
     isolation: isolate;
-    color: #fff0d6;
-    font: 16px/1.4 system-ui, sans-serif;
+    overflow: hidden;
+    color: #fff2da;
+    background: #261727;
+    font: 400 15px/1.4 'Suqi Game Pixel', monospace;
+}
+
+#status [hidden] { display: none; }
+
+#status #hy-cover {
+    width: 100%;
+    inset: 0;
+    overflow: hidden;
+}
+
+#hy-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, #20132955 0%, transparent 28%, #2d132422 60%, #1c1024ed 100%);
+}
+
+#hy-cover #status-splash {
+    object-fit: cover;
+    object-position: center;
+    image-rendering: pixelated;
+    animation: opening-drift 15s ease-in-out infinite alternate;
+}
+
+@keyframes opening-drift {
+    from { transform: scale(1.025) translateY(0); }
+    to { transform: scale(1.095) translateY(-1%); }
+}
+
+#hy-opening-lights {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+#hy-opening-lights span {
+    position: absolute;
+    top: var(--top);
+    left: var(--left);
+    width: var(--size, 4px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #ffdc98;
+    box-shadow: 0 0 12px 3px #ffab5870;
+    opacity: .2;
+    animation: opening-lantern 4.7s var(--lag) ease-in-out infinite alternate;
+}
+
+@keyframes opening-lantern {
+    from { transform: translate(0, 4px); opacity: .15; }
+    to { transform: translate(12px, -19px); opacity: .85; }
+}
+
+#hy-opening-sound {
+    position: absolute;
+    z-index: 2;
+    top: calc(12px + env(safe-area-inset-top));
+    right: calc(12px + env(safe-area-inset-right));
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    padding: 0;
+    border: 1px solid #e3b47e;
+    border-radius: 10px;
+    background: #3e281fdb;
+    color: #ffdda2;
+    touch-action: manipulation;
+}
+
+#hy-opening-sound .speaker {
+    width: 24px;
+    height: 24px;
+    background: currentColor;
+    clip-path: polygon(0 33%, 25% 33%, 59% 11%, 59% 89%, 25% 67%, 0 67%);
+}
+
+#hy-opening-sound::after {
+    content: "";
+    position: absolute;
+    width: 9px;
+    height: 14px;
+    right: 11px;
+    border-right: 2px solid currentColor;
+    border-radius: 50%;
+}
+
+#hy-opening-sound[aria-pressed="false"]::after {
+    height: 0;
+    width: 11px;
+    border: 0;
+    border-top: 2px solid #ffb886;
+    border-radius: 0;
+    transform: rotate(-45deg);
 }
 
 #hy-loading-panel {
     position: absolute;
-    right: max(18px, env(safe-area-inset-right));
-    bottom: calc(18px + env(safe-area-inset-bottom));
-    left: max(18px, env(safe-area-inset-left));
+    bottom: calc(clamp(22px, 13vh, 120px) + env(safe-area-inset-bottom));
+    right: max(20px, env(safe-area-inset-right));
+    left: max(20px, env(safe-area-inset-left));
     display: grid;
-    gap: 10px;
     align-items: center;
-    width: auto;
-    max-width: 340px;
+    gap: 11px;
+    max-width: 320px;
     margin-inline: auto;
-    padding: 18px 20px;
-    border: 1px solid #c98d50;
-    border-radius: 12px;
-    background: #2e1a20f5;
-    box-shadow: 0 6px 24px #21101888;
     text-align: center;
 }
 
 #hy-loading-panel > * { margin: 0; }
 
-#status #hy-loading {
-    position: static;
-    color: #f9e2c0;
-    font: inherit;
-    letter-spacing: normal;
+#hy-welcome {
+    font: 400 19px/1.3 'Suqi Game Pixel', monospace;
+    color: #ffdfab;
+    text-shadow: 0 2px 5px #211024, 0 4px 16px #211024;
 }
+
+#hy-loading-panel button {
+    min-height: 46px;
+    width: min(100%, 210px);
+    margin-inline: auto;
+    border: 1px solid #ffc078;
+    border-radius: 8px;
+    color: #fff0cc;
+    background: #712d25f2;
+    box-shadow: 0 3px 10px #180819a8;
+    font: inherit;
+    font-size: 17px;
+    touch-action: manipulation;
+}
+
+#hy-opening-sound:focus-visible,
+#hy-loading-panel button:focus-visible {
+    outline: 2px solid #fff4d7;
+    outline-offset: 3px;
+}
+
+#hy-progress-row { display: none; }
+#status[data-mode="progress"] #hy-progress-row { display: grid; gap: 6px; }
+#hy-progress-wrap { position: relative; }
 
 #status #status-progress {
     position: static;
@@ -42,26 +155,12 @@
     overflow: hidden;
     appearance: none;
     border-radius: 8px;
-    background: #59404b;
+    background: #4c3341;
 }
-
-#status-progress::-webkit-progress-bar { background: #59404b; }
+#status-progress::-webkit-progress-bar { background: #4c3341; }
 #status-progress::-webkit-progress-value { background: #ffd089; }
 #status-progress::-moz-progress-bar { background: #ffd089; }
-
-#hy-percent { color: #ffe0aa; font-variant-numeric: tabular-nums; }
-
-#hy-loading-panel button {
-    min-height: 44px;
-    border: 1px solid #f3ca8b;
-    border-radius: 6px;
-    font: 600 17px/1.3 system-ui, sans-serif;
-    color: #3a211f;
-    background: #f3ca8b;
-    touch-action: manipulation;
-}
-
-#hy-loading-panel button[hidden] { display: none; }
+#hy-percent { color: #ffe0aa; font-size: 13px; font-variant-numeric: tabular-nums; line-height: 1; }
 
 #status #status-notice {
     position: static;
@@ -69,29 +168,19 @@
     padding: 0;
     border: 0;
     background: transparent;
-    font: inherit;
     color: #fff0d6;
+    font: inherit;
+    font-size: 13px;
 }
-
 #status[data-mode="error"] #status-notice { display: block; }
 
-#hy-progress-wrap { position: relative; }
-
-#hy-progress-sweep,
-#hy-chapter-activity {
+#hy-progress-sweep, #hy-chapter-activity {
     pointer-events: none;
     overflow: hidden;
     border-radius: 8px;
     color: #ffd089;
 }
-
-#hy-progress-sweep {
-    position: absolute;
-    inset: 0;
-    visibility: hidden;
-}
-
-#status[data-mode="loading"] #hy-progress-sweep { visibility: visible; }
+#hy-progress-sweep { position: absolute; inset: 0; }
 
 #hy-chapter-activity {
     position: absolute;
@@ -105,7 +194,6 @@
     margin-inline: auto;
     background: #59404b;
 }
-
 .suqi-content-loading #hy-chapter-activity { display: block; }
 
 #hy-progress-sweep::after,
@@ -114,7 +202,6 @@
     position: absolute;
     top: 0;
     left: 0;
-    display: block;
     width: 38%;
     height: 100%;
     border-radius: inherit;
@@ -128,10 +215,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    #hy-progress-sweep::after,
-    #hy-chapter-activity::after {
-        animation: none;
-        width: 100%;
-        opacity: .45;
-    }
+    #hy-cover #status-splash, #hy-opening-lights span,
+    #hy-progress-sweep::after, #hy-chapter-activity::after { animation: none; }
 }
