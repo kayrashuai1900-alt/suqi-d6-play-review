@@ -1,0 +1,311 @@
+{
+  "packageId": "opening-page-width-1207-bc38cc380013",
+  "displayVersion": "12-07 · 书页一成露出版",
+  "fingerprint": "bc38cc380013",
+  "sha256": "bc38cc38001372809c35b676b362643db1d690f97e5c4f38c589013dbfe610fc",
+  "source": "d6a290e1320fbac26b164cb4e89d6df12c43ffe2+parking-r03-b39a59e2fd86+estate-entry-b3d070e7aef2+love-final-1371280a5379+final-review-5710acd05e64+archive-and-finale-f166e536c5dd+finale-bridge-ca581c058b46+chapter-directory-8b51ef7b3ee0+opening-book-edeb2306a53a+book-page-turn-e271440615f0+animated-home-book-039d3abb9924+startup-recovery-239dd17baef7+estate-directory-welcome-5330c5f89644+global-ui-67b4ed93ac09+book-opening-0cb4a6693ba5+book-navigation-9e0a3f5d4367+directory-opening-0227f5e688b3+book-half-turn-and-card-layout-c47e350a662e+estate-r16-84aac29c0d4f+village-c686fbede26b+shared-release-step1+love-d6-34ee17ab6580+release-1205+d6-c3a3ad33d013+estate-6b69dff02029+village-dd089af44b66",
+  "startupBytes": 25384132,
+  "packs": 183,
+  "deliveryPath": "review/candidate/latest/",
+  "targetBranch": "review/release-1207-preview",
+  "entry": "friends.html",
+  "sources": {
+    "opening": {
+      "packageId": "release-1206-opening-refine-ce1c9b16e184",
+      "fingerprint": "d16ba86e874f",
+      "sha256": "d16ba86e874ff32b64efcb81b6b9ff7220c29c4c18f1a8befe889e061937c7ad",
+      "displayVersion": "12-06 · 开篇文字与按钮修订",
+      "owner": "001",
+      "ref": "review/hud-layout-1206",
+      "commit": "900212b15aab745163e2cbca3898391820403a3e"
+    },
+    "love": {
+      "packageId": "love-1207-hud-compact-99b7598e4dbb",
+      "fingerprint": "99b7598e4dbb",
+      "sha256": "99b7598e4dbb1be3fcca10bfe02bf4554186887d1679258591a276b0456b71b4",
+      "displayVersion": "default v1.3.14 · 爱情篇短任务条",
+      "owner": "D6",
+      "ref": "review/v1.3.0-final",
+      "commit": "c5f6a9816f688f142dcb426877af0c7abb3a59f4"
+    },
+    "estate": {
+      "packageId": "estate-taskbar-1207-9756c0e813c7",
+      "fingerprint": "9756c0e813c7",
+      "sha256": "9756c0e813c72325640eb026193ed7296b2de27bc8d50e8ec0510967c3aee29d",
+      "displayVersion": "12-07 · 山庄任务条审核",
+      "owner": "V7",
+      "ref": "review/estate-hud-1206",
+      "commit": "8c92e93699ed690235bb9b85963b79e13b039eb2"
+    },
+    "village": {
+      "packageId": "village-1205-dd089af44b66",
+      "fingerprint": "dd089af44b66",
+      "sha256": "dd089af44b6665507671bc9cafa8c72c42e09c81940232637154113c320107e6",
+      "displayVersion": "12-05 村庄手机交互",
+      "owner": "C1",
+      "ref": "review/village-1205",
+      "commit": "e64076e55654cc343ae05fa545991a8dbd47dbda"
+    }
+  },
+  "changes": {
+    "integration": [
+      "hongyuan/boot.gd",
+      "hongyuan/checkpoint.gd",
+      "hongyuan/player.gd",
+      "hongyuan/wedding.gd",
+      "hongyuan/world_entry.gd"
+    ],
+    "sharedArt": "爱情篇继续读取自身宾客图集，R16 单独读取原版山庄图集。",
+    "preservedVillageBridges": {
+      "ayu_home/v4/home.gd": "Preserve active shared HUD spacing via game_toolbar_bottom",
+      "ayu_home/v4/actor.gd": "Preserve active final punctuation filter; c1 actor compiled script/remap byte-identical to active pre-global actor, so this is the same actor with the approved one-line speech normalization"
+    },
+    "unlock": "爱情篇完成后解锁罗曼山庄。新档首次入座后解锁裳泓村，既有完成档沿用。",
+    "browserCheckpoint": "hongyuan_friends_save.json",
+    "loveOnly": {
+      "startupUpdates": [
+        "hongyuan/chapters/call.json",
+        "hongyuan/chapters/shizuoka.json",
+        "hongyuan/games/care.gd",
+        "hongyuan/games/desk_intro.gd",
+        "hongyuan/games/finale.gd",
+        "hongyuan/games/fireworks.gd",
+        "hongyuan/games/registration.gd",
+        "hongyuan/games/ringtoss.gd",
+        "hongyuan/games/song.gd",
+        "hongyuan/scene_crowds.json",
+        "hongyuan/scene_migrations.json",
+        "hongyuan/scene_runner.gd",
+        "hongyuan/ui/chapter_book.gd",
+        "hongyuan/ui/story_transition.gd",
+        "hongyuan/world_scale.gd"
+      ],
+      "supersededScriptEntries": [
+        "hongyuan/games/care.gd.remap",
+        "hongyuan/games/care.gdc",
+        "hongyuan/games/fireworks.gd.remap",
+        "hongyuan/games/fireworks.gdc"
+      ],
+      "contentGroupsUpdated": [
+        "call",
+        "finale"
+      ]
+    },
+    "release1205": {
+      "loveStartup": [
+        "hongyuan/boot.gd",
+        "hongyuan/copy.json",
+        "hongyuan/games/fishing.gd",
+        "hongyuan/games/pandas.gd",
+        "hongyuan/games/photo.gd",
+        "hongyuan/player.gd",
+        "hongyuan/scene_runner.gd",
+        "hongyuan/ui/chapter_book.gd",
+        "hongyuan/ui/chapter_settlement.gd",
+        "hongyuan/ui/content_overlay.gd",
+        "hongyuan/ui/game_controls.gd",
+        "hongyuan/ui/story_caption.gd",
+        "hongyuan/ui/story_transition.gd"
+      ],
+      "loveAliases": [
+        "hongyuan/games/fishing_base.gd.remap",
+        "hongyuan/games/fishing_base.gdc",
+        "hongyuan/games/pandas_base.gd.remap",
+        "hongyuan/games/pandas_base.gdc",
+        "hongyuan/ui/content_overlay_base.gd.remap",
+        "hongyuan/ui/content_overlay_base.gdc"
+      ],
+      "friendsViewport": "D6 friends.html and index.viewport.js",
+      "updatedContentParts": {
+        "estate": "estate-9280b0b8d55912e134a3.pck",
+        "world": "world-e4dbf55e65ca0208f7fd.pck",
+        "village": "village-53a4024393a213855863.pck"
+      },
+      "villageAndEstateEntry": "hongyuan/world_entry.gd",
+      "previewOnlyBrowserSaveKey": "hongyuan_friends_preview_1205_save.json"
+    },
+    "release1206First": {
+      "issueComment": "7446831485",
+      "frontEndEntry": "friends.html",
+      "usesStaticOpeningArt": true,
+      "chapterActivityScript": "hongyuan/ui/content_overlay.gd",
+      "sw": "suqi-packs-sw.js",
+      "engineSHA256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    "release1206Autoload": {
+      "entrySHA256": "b5c68ab2239339d313d9df57a2038f4cf6da3fa870c250fe7fd385a0a51e07f3",
+      "loaderSHA256": "f79715f75268b2be66d396f8213888a85d835eaca5a8d06547c2b3903166559a",
+      "autoStartsOnOpen": true,
+      "buttonBeforeProgress": true
+    },
+    "release1206Opening": {
+      "workOrder": "7448019809",
+      "entrySHA256": "f225f22a7e5f1ce396f94f944e0b4c28a57ae13c0c2fdbe922ab59cc4c70e523",
+      "startupUnchanged": true,
+      "welcome": "欢迎来到，苏七镇",
+      "assetRevisions": {
+        "index.quick-load.js": "784beef6dda1",
+        "index.quick-load.css": "09fa4ccb5666",
+        "index.opening-audio.wav": "1205f1330020"
+      },
+      "openingArtworkAndSoundBytes": 730535
+    },
+    "release1206OpeningFont": {
+      "font": "Fusion Pixel 12px Proportional SC",
+      "fontSourceSHA256": "de421b3da7b20e045f0712ee838f30c225f4610b348efb37e2b31baa98860cbf",
+      "fontSubsetSHA256": "cedcb6ead3e5289530549aa5f7e40c8cc3732b494ebbe29ce64ab300ba17c764",
+      "fontSubsetBytes": 2160,
+      "glyphs": 42
+    },
+    "release1206Six": {
+      "issueComment": "7448534283",
+      "startupScriptPaths": [
+        "assets/estate_map/noto-serif-sc-atlas.woff2.import",
+        "ayu_home/v4/home.gd",
+        "hongyuan/boot.gd",
+        "hongyuan/ui/game_controls.gd",
+        "hongyuan/ui/opening_book.gd",
+        "hongyuan/ui/runtime_ui.gd",
+        "hongyuan/world_entry.gd",
+        "project.binary"
+      ],
+      "frameAspect": "9:16",
+      "frameDesignSize": [
+        540,
+        960
+      ],
+      "frameBackground": "#3b2a22",
+      "frameIssueComment": "7448616498",
+      "keyboardLocksFrame": true,
+      "bookStartsDirectly": true,
+      "audioPreferenceKey": "suqi_audio_muted",
+      "noWorkerNetworkFallback": true,
+      "audioWorkletOptional": true,
+      "webOpeningFontSizes": {
+        "welcome": 19,
+        "button": 17,
+        "error": 13,
+        "progress": 13
+      },
+      "errorBelowRetry": true,
+      "entrySHA256": "fa6602868740541e452caa2a9f19118b2750fb9ea67f4c331ed2ce1526aeab68",
+      "webFontSHA256": "60460507d3896312b739643bdf51fe0c520c632520f4fa93d7903d9d37e959a4",
+      "webFontBytes": 6372
+    },
+    "hudCore": {
+      "issueComments": [
+        7450113412,
+        7450209547,
+        7450220115
+      ],
+      "godotPaths": [
+        "hongyuan/assets/round1/common/game_book/preface-paper.jpg",
+        "hongyuan/boot.gd",
+        "hongyuan/ui/game_controls.gd",
+        "hongyuan/ui/opening_book.gd",
+        "hongyuan/ui/runtime_ui.gd",
+        "hongyuan/world_entry.gd",
+        "project.binary",
+        "shared/game_hud.gd",
+        "shared/game_icons.gd",
+        "shared/game_theme.tres",
+        "shared/scene_fade.gd",
+        "shared/speech_bubbles.gd"
+      ],
+      "webPaths": [
+        "index.completion-share.css",
+        "index.quick-load.css",
+        "index.viewport.css",
+        "index.viewport.js"
+      ],
+      "gameFrame": [
+        540,
+        960
+      ],
+      "safeInset": 24,
+      "frameBackground": "#241812",
+      "fontDesignSizes": [
+        12,
+        24,
+        36
+      ],
+      "chapterIntegration": "pending chapter review packages"
+    },
+    "openingRefinement": {
+      "issueComment": 7450822872,
+      "onlyGodotPath": "hongyuan/ui/opening_book.gd",
+      "dividerGapDesignPixels": 25.5,
+      "atomicTerms": [
+        "@阿鱼 ayu_",
+        "这一天"
+      ],
+      "responsiveCoverAction": true,
+      "deskLayer": "waiting for separate art verification"
+    }
+  },
+  "parentFingerprint": "141a54ba34a8",
+  "parentSHA256": "141a54ba34a8fcd2d2a677382ddb80752effda36376d4c1b491a404b1fd7d6c3",
+  "parentPackageId": "opening-pages-1207-141a54ba34a8",
+  "entryBuild": "A-bc38cc380013-1207-opening-page-width",
+  "reviewOnly": true,
+  "integration1207": {
+    "approvedIn": 7466442967,
+    "loveStartupDelta": [
+      "hongyuan/games/desk_intro.gd",
+      "hongyuan/games/fishing.gd",
+      "hongyuan/games/onsen.gd",
+      "hongyuan/games/onsen.gd.remap",
+      "hongyuan/games/pandas.gd",
+      "hongyuan/games/photo.gd",
+      "hongyuan/games/registration.gd",
+      "hongyuan/games/ringtoss.gd",
+      "hongyuan/player.gd",
+      "hongyuan/scene_crowds.json",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/chapter_book.gd",
+      "hongyuan/ui/love_hud.gd",
+      "hongyuan/ui/love_joystick.gd",
+      "hongyuan/ui/story_caption.gd",
+      "shared/game_hud.gd"
+    ],
+    "estateStartupDelta": [
+      "hongyuan/content_manifest.json",
+      "hongyuan/world_entry.gd"
+    ],
+    "estateContentDelta": {
+      "estate": [
+        "hongyuan/estate_objectives.gd",
+        "hongyuan/estate_shared_ui.gd",
+        "hongyuan/wedding.gd"
+      ],
+      "world": [
+        "assets/layered/scene_luoman_estate_approach/layout.json"
+      ]
+    },
+    "compactHudSHA256": "4d940e4ad8ab8f04601c385345055c46f5431082159b0a45f111a1763e2bf2b0",
+    "frozenVillageContent": [
+      {
+        "file": "village-53a4024393a213855863.pck",
+        "bytes": 3666980,
+        "sha256": "53a4024393a213855863e88c2c82e780482858a6a195717b771119282b257445"
+      }
+    ]
+  },
+  "inlineAdvance1207": {
+    "workOrder": 7467838379,
+    "baseCommit": "ad485e2cd0d008629468fc7baff1137959d8241e",
+    "changedEngineResources": [
+      "shared/game_hud.gd"
+    ],
+    "sourcePath": "godot/shared/game_hud.gd",
+    "sourceSHA256": "aaa7b3d9406ed8ebfa465f489fd6d7d190ad93caa8fddabc4803b04467d0a6df"
+  },
+  "opening1207": {
+    "workOrder": 7475606226,
+    "acceptedArt": "d80304028fe357e57b1dd365f33fb91cbde60e3a",
+    "textureImportPaths": [],
+    "changedEngineResources": {
+      "hongyuan/ui/opening_book.gd": "3d988102bcc3a914cc58bbf887ff532c2555e0ac3d885e3ff78188adb08a031f"
+    }
+  }
+}
