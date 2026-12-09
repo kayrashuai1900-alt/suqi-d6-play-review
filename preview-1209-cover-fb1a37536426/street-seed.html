@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直接进到指定一步（预览用）</title>
+<style>body{margin:0;background:#2a1b14;color:#f3dfc8;font:16px/1.6 sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px}code{color:#ecc478}</style>
+</head>
+<body>
+<p id="msg">正在进入……</p>
+<script>
+// Writes this preview's own save slot so the game opens at the chosen step, then goes to the game.
+// It only touches this preview's save (not the public game's save).
+// Usage: street-seed.html?step=shanghai/drive   (default: shanghai/street_intro)
+// Steps: prologue/closed, prologue/unfinished_letter, prologue/open, prologue/line_to_road,
+//        shanghai/street_intro, shanghai/board_car, shanghai/drive, shanghai/parked, shanghai/other_car,
+//        shanghai/approach_axiao, shanghai/line_1 ... shanghai/line_6, shanghai/chat_ayu, finale/finale
+(function () {
+    var key = 'hongyuan_friends_preview_street_fb1a37536426_save.json';
+    var step = new URLSearchParams(location.search).get('step') || 'shanghai/street_intro';
+    try {
+        localStorage.setItem(key, JSON.stringify({
+            version: 1, revision: 1, runId: '00000000000000000000000000000000',
+            stepId: step, materials: {}, pandaUsed: false,
+            guest: { name: '测试', look: '01' }
+        }));
+        localStorage.setItem(key + '.legacy_imported', '1');
+    } catch (e) {
+        document.getElementById('msg').textContent = '这个浏览器不让写存档，请改用 friends.html 正常进入。';
+        return;
+    }
+    location.replace('./friends.html');
+})();
+</script>
+</body>
+</html>
