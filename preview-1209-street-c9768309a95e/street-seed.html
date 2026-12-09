@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直接进上海街道</title>
+<style>body{margin:0;background:#2a1b14;color:#f3dfc8;font:16px/1.6 sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px}</style>
+</head>
+<body>
+<p id="msg">正在进入上海街道……</p>
+<script>
+// Writes this preview's own save slot so the game opens at the Shanghai street, then goes to the game.
+// It only touches this preview's save (not the public game's save).
+(function () {
+    var key = 'hongyuan_friends_preview_street_c9768309a95e_save.json';
+    try {
+        localStorage.setItem(key, JSON.stringify({
+            version: 1, revision: 1, runId: '00000000000000000000000000000000',
+            stepId: 'shanghai/street_intro', materials: {}, pandaUsed: false,
+            guest: { name: '测试', look: '01' }
+        }));
+        localStorage.setItem(key + '.legacy_imported', '1');
+    } catch (e) {
+        document.getElementById('msg').textContent = '这个浏览器不让写存档，请改用 friends.html 正常进入。';
+        return;
+    }
+    location.replace('./friends.html');
+})();
+</script>
+</body>
+</html>
