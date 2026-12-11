@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+	<head>
+<base href="../">
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="suqi-version" content="default v1.3.11">
+		<meta charset="utf-8">
+
+		<title>苏七镇奇缘</title>
+		<style>
+html, body, #canvas {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+body {
+	color: white;
+	background-color: black;
+	overflow: hidden;
+	touch-action: none;
+}
+
+#canvas {
+	display: block;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#status, #status-splash, #status-progress {
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+
+#status, #status-splash {
+	top: 0;
+	bottom: 0;
+}
+
+#status {
+	background-color: #242424;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	visibility: hidden;
+}
+
+#status-splash {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+}
+
+#status-splash.show-image--false {
+	display: none;
+}
+
+#status-splash.fullsize--true {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+#status-splash.use-filter--false {
+	image-rendering: pixelated;
+}
+
+#status-progress, #status-notice {
+	display: none;
+}
+
+#status-progress {
+	bottom: 10%;
+	width: 50%;
+	margin: 0 auto;
+}
+
+#status-notice {
+	background-color: #5b3943;
+	border-radius: 0.5rem;
+	border: 1px solid #9b3943;
+	color: #e0e0e0;
+
+	font-family: 'Suqi Game Pixel';
+	line-height: 1.3;
+	margin: 0 2rem;
+	overflow: hidden;
+	padding: 1rem;
+	text-align: center;
+	z-index: 1;
+}
+		</style>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<style>body{--hy-top:env(safe-area-inset-top,0px);--hy-right:env(safe-area-inset-right,0px);--hy-bottom:env(safe-area-inset-bottom,0px);--hy-left:env(safe-area-inset-left,0px)}</style>
+	<!-- hongyuan-splash --><style>
+body{background-color:#2c201b}
+#status{visibility:visible;background-color:#321e2b}
+#hy-cover{position:absolute;inset:var(--hy-top) var(--hy-right) var(--hy-bottom) var(--hy-left);margin:auto;width:min(calc(100% - var(--hy-left) - var(--hy-right)),calc((var(--suqi-vh, 100dvh) - var(--hy-top) - var(--hy-bottom)) * .5625));overflow:hidden;pointer-events:none}
+html.suqi-fill #hy-cover{inset:0;width:100%;height:100%}
+#hy-cover #status-splash{position:static;display:block;transform:none;margin:0;width:100%;height:100%;object-fit:cover}
+#hy-cover .hy-opening-logo{position:absolute;top:15.5%;left:50%;transform:translateX(-50%);width:min(calc((var(--suqi-vh, 100dvh) - var(--hy-top) - var(--hy-bottom)) * .4725),92%);height:auto}
+#status-progress{bottom:calc(4% + env(safe-area-inset-bottom,0px));width:min(60vw,320px);accent-color:#e7b65c}
+#hy-loading{position:absolute;left:0;right:0;bottom:calc(4% + env(safe-area-inset-bottom,0px) + 26px);text-align:center;color:#f3dfc8;font:400 16px/1.4 "Suqi Game Pixel",monospace;letter-spacing:.08em}
+</style>
+<link rel="preload" href="preview-1207/index.opening-font.woff2?v=60460507d389" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="preview-1211-chapterbook-4b2e807ef782/index.viewport.css?v=210918a84e2f">
+<link rel="stylesheet" href="preview-1207/index.completion-share.css?v=ba306adad974">
+<script src="preview-1207/index.audio-preference.js?v=9edcdfc457eb"></script>
+<link rel="stylesheet" href="preview-1207/index.quick-load.css?v=20121ccfb5ba">
+<script src="index.completion-share.js?v=f2b9723d6ccb" data-posters="[{&quot;id&quot;:2,&quot;url&quot;:&quot;index.completion-poster-p2-fd706a546a4f.png&quot;},{&quot;id&quot;:3,&quot;url&quot;:&quot;index.completion-poster-p3-5be4b52c287c.png&quot;},{&quot;id&quot;:4,&quot;url&quot;:&quot;index.completion-poster-p4-ef741ea969b5.png&quot;},{&quot;id&quot;:5,&quot;url&quot;:&quot;index.completion-poster-p5-8f8ad0ae0bb9.png&quot;},{&quot;id&quot;:1,&quot;url&quot;:&quot;index.completion-poster-p1-3fda3fd438cd.png&quot;}]" data-friends="https://kayrashuai1900-alt.github.io/suqi-d6-play-review/preview-1211-chapterbook-4b2e807ef782/friends.html" defer></script><meta name="review-build" content="A-4b2e807ef782-chapterbook"><meta name="hongyuan-audience" content="friends"><meta name="robots" content="noindex"><style id="suqi-visual-viewport">
+html,body{position:fixed;inset:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none}
+#status{width:var(--suqi-vw,100%);height:var(--suqi-vh,100%)}
+</style></head>
+	<body>
+		<audio id="hy-town-music" loop preload="none" data-src="preview-1207/index.opening-audio.wav?v=1205f1330020"></audio><canvas id="canvas" tabindex="-1" inert>
+			Your browser does not support the canvas tag.
+		</canvas>
+
+		<noscript>
+			Your browser does not support JavaScript.
+		</noscript>
+
+		<div id="hy-chapter-activity" aria-hidden="true"></div>
+		<div id="status" data-mode="welcome" tabindex="0" aria-labelledby="hy-welcome">
+			<div id="hy-cover" aria-hidden="true">
+				<img id="status-splash" src="index.splash.jpg?v=8ebcfaa83a98" alt="">
+				<div id="hy-opening-lights">
+					<span style="--left:17%;--top:22%;--size:5px;--lag:-1.4s"></span>
+					<span style="--left:72%;--top:29%;--size:3px;--lag:-3.1s"></span>
+					<span style="--left:53%;--top:42%;--lag:-2.2s"></span>
+					<span style="--left:32%;--top:55%;--size:3px;--lag:-1.7s"></span>
+					<span style="--left:80%;--top:57%;--size:6px;--lag:-4s"></span>
+					<span style="--left:42%;--top:69%;--size:4px;--lag:-3.4s"></span>
+				</div>
+			</div>
+			<button id="hy-opening-sound" type="button" aria-label="关闭声音" aria-pressed="true"><span class="speaker" aria-hidden="true"></span></button>
+			<div id="hy-loading-panel">
+				<h1 id="hy-welcome">欢迎来到，苏七镇</h1>
+				<button id="hy-enter" hidden type="button">开始游戏</button>
+				<div id="hy-progress-row">
+					<div id="hy-progress-wrap">
+						<progress id="status-progress" max="100" value="0" aria-label="加载进度"></progress>
+						<span id="hy-progress-sweep" aria-hidden="true"></span>
+					</div>
+					<output id="hy-percent" for="status-progress">0%</output>
+				</div>
+				<button id="hy-retry" hidden type="button">重试</button>
+				<p id="status-notice" hidden role="alert">加载失败，请检查网络后重试。</p>
+			</div>
+		</div>
+<script id="hy-boot-config" type="application/json">{"config":{"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":true,"fileSizes":{"index.wasm":39514754,"preview-1211-chapterbook-4b2e807ef782/love-4b2e807ef782.pck":18214328},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4},"engineScript":"preview-1207/index.js?v=ca5aa6bdfd34","mainPack":"preview-1211-chapterbook-4b2e807ef782/love-4b2e807ef782.pck","workerControl":425,"workerScript":"suqi-packs-sw.js?wasm=fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0&v=d1e44652275d"}</script>
+<script src="preview-1211-chapterbook-4b2e807ef782/index.preview.js?v=e8652bb66af8"></script>
+<script src="preview-1211-chapterbook-4b2e807ef782/index.viewport.js?v=0e08231f647c"></script>
+<script src="preview-1207/index.quick-load.js?v=dcbb6af1ea4d" defer></script>
+	</body>
+</html>
