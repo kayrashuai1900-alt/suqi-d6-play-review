@@ -1,0 +1,1020 @@
+{
+  "packageId": "love-slim-1212-0a433149eae7",
+  "displayVersion": "12-12 · 爱情篇压图",
+  "fingerprint": "0a433149eae7",
+  "sha256": "0a433149eae7a136a4ab898a08af8578748599e1c09bc787aae729d991f642c2",
+  "source": "d6a290e1320fbac26b164cb4e89d6df12c43ffe2+parking-r03-b39a59e2fd86+estate-entry-b3d070e7aef2+love-final-1371280a5379+final-review-5710acd05e64+archive-and-finale-f166e536c5dd+finale-bridge-ca581c058b46+chapter-directory-8b51ef7b3ee0+opening-book-edeb2306a53a+book-page-turn-e271440615f0+animated-home-book-039d3abb9924+startup-recovery-239dd17baef7+estate-directory-welcome-5330c5f89644+global-ui-67b4ed93ac09+book-opening-0cb4a6693ba5+book-navigation-9e0a3f5d4367+directory-opening-0227f5e688b3+book-half-turn-and-card-layout-c47e350a662e+estate-r16-84aac29c0d4f+village-c686fbede26b+shared-release-step1+love-d6-34ee17ab6580+release-1205+d6-c3a3ad33d013+estate-6b69dff02029+village-dd089af44b66",
+  "startupBytes": 15691716,
+  "packs": 183,
+  "deliveryPath": "review/candidate/latest/",
+  "targetBranch": "review/release-1207-full-preview",
+  "entry": "friends.html",
+  "sources": {
+    "opening": {
+      "owner": "001",
+      "ref": "review/opening-page-width-1207",
+      "commit": "70321b7a87c288ec9d9a8f46f55344e77b27fafc",
+      "issueComment": 7475920600,
+      "packageId": "opening-page-width-1207-bc38cc380013",
+      "fingerprint": "bc38cc380013",
+      "sha256": "bc38cc38001372809c35b676b362643db1d690f97e5c4f38c589013dbfe610fc"
+    },
+    "openingCompression": {
+      "owner": "001",
+      "ref": "review/opening-compression-1207",
+      "commit": "3bcadd1b1edc1f79b3f7d552c96215d224550e2c",
+      "issueComment": 7476538103,
+      "packageId": "opening-compression-1207-b0939c35d3ae",
+      "fingerprint": "b0939c35d3ae",
+      "sha256": "b0939c35d3aef54e0abad719e8e71161e3451517d443d7e150abaa2073b4f934"
+    },
+    "love": {
+      "owner": "D6",
+      "ref": "review/v1.3.0-final",
+      "commit": "57b5191c7b6c513d9222282d1a6bd790b55176c9",
+      "issueComment": 7474636559,
+      "packageId": "love-1207-onsen-065b147f63a0",
+      "fingerprint": "065b147f63a0",
+      "sha256": "065b147f63a013422ed85bace9420c1a56e3dbbf2a164d51b062d889b0d01f63"
+    },
+    "fireworks": {
+      "owner": "D6",
+      "ref": "review/v1.3.0-final",
+      "commit": "eb54784c8fb140890a2b378736bde3c9e7351890",
+      "issueComment": 7477720499,
+      "packageId": "love-1207-fireworks-rhythm-af93016ed57b",
+      "fingerprint": "af93016ed57b",
+      "sha256": "af93016ed57beb7fb59a44a59cc9a89a83a4a8a21d79930689c5e2f4732fa0dc"
+    },
+    "estate": {
+      "owner": "V7",
+      "ref": "review/estate-hud-1206",
+      "commit": "378b4d925d60718770c9763948e8535faa1e40a1",
+      "issueComment": 7473831921,
+      "packageId": "estate-inline-1207-cf6a9f26d5fd",
+      "fingerprint": "cf6a9f26d5fd",
+      "sha256": "cf6a9f26d5fd9be39fd9b19da7aa1378b5744cb200c95534995641aad3950dc8"
+    },
+    "village": {
+      "owner": "C1",
+      "ref": "review/village-1205",
+      "commit": "e64076e55654cc343ae05fa545991a8dbd47dbda",
+      "issueComment": 7457786038,
+      "packageId": "village-1205-dd089af44b66",
+      "fingerprint": "dd089af44b66",
+      "sha256": "dd089af44b6665507671bc9cafa8c72c42e09c81940232637154113c320107e6"
+    }
+  },
+  "changes": {
+    "integration": [
+      "hongyuan/boot.gd",
+      "hongyuan/checkpoint.gd",
+      "hongyuan/player.gd",
+      "hongyuan/wedding.gd",
+      "hongyuan/world_entry.gd"
+    ],
+    "sharedArt": "爱情篇继续读取自身宾客图集，R16 单独读取原版山庄图集。",
+    "preservedVillageBridges": {
+      "ayu_home/v4/home.gd": "Preserve active shared HUD spacing via game_toolbar_bottom",
+      "ayu_home/v4/actor.gd": "Preserve active final punctuation filter; c1 actor compiled script/remap byte-identical to active pre-global actor, so this is the same actor with the approved one-line speech normalization"
+    },
+    "unlock": "爱情篇完成后解锁罗曼山庄。新档首次入座后解锁裳泓村，既有完成档沿用。",
+    "browserCheckpoint": "hongyuan_friends_save.json",
+    "loveOnly": {
+      "startupUpdates": [
+        "hongyuan/chapters/call.json",
+        "hongyuan/chapters/shizuoka.json",
+        "hongyuan/games/care.gd",
+        "hongyuan/games/desk_intro.gd",
+        "hongyuan/games/finale.gd",
+        "hongyuan/games/fireworks.gd",
+        "hongyuan/games/registration.gd",
+        "hongyuan/games/ringtoss.gd",
+        "hongyuan/games/song.gd",
+        "hongyuan/scene_crowds.json",
+        "hongyuan/scene_migrations.json",
+        "hongyuan/scene_runner.gd",
+        "hongyuan/ui/chapter_book.gd",
+        "hongyuan/ui/story_transition.gd",
+        "hongyuan/world_scale.gd"
+      ],
+      "supersededScriptEntries": [
+        "hongyuan/games/care.gd.remap",
+        "hongyuan/games/care.gdc",
+        "hongyuan/games/fireworks.gd.remap",
+        "hongyuan/games/fireworks.gdc"
+      ],
+      "contentGroupsUpdated": [
+        "call",
+        "finale"
+      ]
+    },
+    "release1205": {
+      "loveStartup": [
+        "hongyuan/boot.gd",
+        "hongyuan/copy.json",
+        "hongyuan/games/fishing.gd",
+        "hongyuan/games/pandas.gd",
+        "hongyuan/games/photo.gd",
+        "hongyuan/player.gd",
+        "hongyuan/scene_runner.gd",
+        "hongyuan/ui/chapter_book.gd",
+        "hongyuan/ui/chapter_settlement.gd",
+        "hongyuan/ui/content_overlay.gd",
+        "hongyuan/ui/game_controls.gd",
+        "hongyuan/ui/story_caption.gd",
+        "hongyuan/ui/story_transition.gd"
+      ],
+      "loveAliases": [
+        "hongyuan/games/fishing_base.gd.remap",
+        "hongyuan/games/fishing_base.gdc",
+        "hongyuan/games/pandas_base.gd.remap",
+        "hongyuan/games/pandas_base.gdc",
+        "hongyuan/ui/content_overlay_base.gd.remap",
+        "hongyuan/ui/content_overlay_base.gdc"
+      ],
+      "friendsViewport": "D6 friends.html and index.viewport.js",
+      "updatedContentParts": {
+        "estate": "estate-9280b0b8d55912e134a3.pck",
+        "world": "world-e4dbf55e65ca0208f7fd.pck",
+        "village": "village-53a4024393a213855863.pck"
+      },
+      "villageAndEstateEntry": "hongyuan/world_entry.gd",
+      "previewOnlyBrowserSaveKey": "hongyuan_friends_preview_1205_save.json"
+    },
+    "release1206First": {
+      "issueComment": "7446831485",
+      "frontEndEntry": "friends.html",
+      "usesStaticOpeningArt": true,
+      "chapterActivityScript": "hongyuan/ui/content_overlay.gd",
+      "sw": "suqi-packs-sw.js",
+      "engineSHA256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    "release1206Autoload": {
+      "entrySHA256": "b5c68ab2239339d313d9df57a2038f4cf6da3fa870c250fe7fd385a0a51e07f3",
+      "loaderSHA256": "f79715f75268b2be66d396f8213888a85d835eaca5a8d06547c2b3903166559a",
+      "autoStartsOnOpen": true,
+      "buttonBeforeProgress": true
+    },
+    "release1206Opening": {
+      "workOrder": "7448019809",
+      "entrySHA256": "f225f22a7e5f1ce396f94f944e0b4c28a57ae13c0c2fdbe922ab59cc4c70e523",
+      "startupUnchanged": true,
+      "welcome": "欢迎来到，苏七镇",
+      "assetRevisions": {
+        "index.quick-load.js": "784beef6dda1",
+        "index.quick-load.css": "09fa4ccb5666",
+        "index.opening-audio.wav": "1205f1330020"
+      },
+      "openingArtworkAndSoundBytes": 730535
+    },
+    "release1206OpeningFont": {
+      "font": "Fusion Pixel 12px Proportional SC",
+      "fontSourceSHA256": "de421b3da7b20e045f0712ee838f30c225f4610b348efb37e2b31baa98860cbf",
+      "fontSubsetSHA256": "cedcb6ead3e5289530549aa5f7e40c8cc3732b494ebbe29ce64ab300ba17c764",
+      "fontSubsetBytes": 2160,
+      "glyphs": 42
+    },
+    "release1206Six": {
+      "issueComment": "7448534283",
+      "startupScriptPaths": [
+        "assets/estate_map/noto-serif-sc-atlas.woff2.import",
+        "ayu_home/v4/home.gd",
+        "hongyuan/boot.gd",
+        "hongyuan/ui/game_controls.gd",
+        "hongyuan/ui/opening_book.gd",
+        "hongyuan/ui/runtime_ui.gd",
+        "hongyuan/world_entry.gd",
+        "project.binary"
+      ],
+      "frameAspect": "9:16",
+      "frameDesignSize": [
+        540,
+        960
+      ],
+      "frameBackground": "#3b2a22",
+      "frameIssueComment": "7448616498",
+      "keyboardLocksFrame": true,
+      "bookStartsDirectly": true,
+      "audioPreferenceKey": "suqi_audio_muted",
+      "noWorkerNetworkFallback": true,
+      "audioWorkletOptional": true,
+      "webOpeningFontSizes": {
+        "welcome": 19,
+        "button": 17,
+        "error": 13,
+        "progress": 13
+      },
+      "errorBelowRetry": true,
+      "entrySHA256": "fa6602868740541e452caa2a9f19118b2750fb9ea67f4c331ed2ce1526aeab68",
+      "webFontSHA256": "60460507d3896312b739643bdf51fe0c520c632520f4fa93d7903d9d37e959a4",
+      "webFontBytes": 6372
+    },
+    "hudCore": {
+      "issueComments": [
+        7450113412,
+        7450209547,
+        7450220115
+      ],
+      "godotPaths": [
+        "hongyuan/assets/round1/common/game_book/preface-paper.jpg",
+        "hongyuan/boot.gd",
+        "hongyuan/ui/game_controls.gd",
+        "hongyuan/ui/opening_book.gd",
+        "hongyuan/ui/runtime_ui.gd",
+        "hongyuan/world_entry.gd",
+        "project.binary",
+        "shared/game_hud.gd",
+        "shared/game_icons.gd",
+        "shared/game_theme.tres",
+        "shared/scene_fade.gd",
+        "shared/speech_bubbles.gd"
+      ],
+      "webPaths": [
+        "index.completion-share.css",
+        "index.quick-load.css",
+        "index.viewport.css",
+        "index.viewport.js"
+      ],
+      "gameFrame": [
+        540,
+        960
+      ],
+      "safeInset": 24,
+      "frameBackground": "#241812",
+      "fontDesignSizes": [
+        12,
+        24,
+        36
+      ],
+      "chapterIntegration": "pending chapter review packages"
+    },
+    "openingRefinement": {
+      "issueComment": 7450822872,
+      "onlyGodotPath": "hongyuan/ui/opening_book.gd",
+      "dividerGapDesignPixels": 25.5,
+      "atomicTerms": [
+        "@阿鱼 ayu_",
+        "这一天"
+      ],
+      "responsiveCoverAction": true,
+      "deskLayer": "waiting for separate art verification"
+    }
+  },
+  "parentFingerprint": "4b2e807ef782",
+  "parentSHA256": "4b2e807ef782f0f5d9d1b6ad844f8c9c59c983491690a5409c05bb0a943b8c5d",
+  "parentPackageId": "chapterbook-1211-4b2e807ef782",
+  "entryBuild": "A-0a433149eae7-slim",
+  "reviewOnly": true,
+  "integration1207": {
+    "workOrder": 7476538103,
+    "fireworksMode": "rhythm",
+    "frozenVillageContent": [
+      {
+        "file": "village-53a4024393a213855863.pck",
+        "bytes": 3666980,
+        "sha256": "53a4024393a213855863e88c2c82e780482858a6a195717b771119282b257445"
+      }
+    ],
+    "frozenVillageGroups": {
+      "village": [
+        {
+          "file": "village-53a4024393a213855863.pck",
+          "bytes": 3666980,
+          "sha256": "53a4024393a213855863e88c2c82e780482858a6a195717b771119282b257445"
+        }
+      ],
+      "village-activities": [
+        {
+          "file": "village-activities-1d85ee5a0d81af957636.pck",
+          "bytes": 3001476,
+          "sha256": "1d85ee5a0d81af95763635ad8d570bc34478a8b49427a336a2ea455b2802a648"
+        },
+        {
+          "file": "village-activities-ee4b824e212e90a1e3f7.pck",
+          "bytes": 3592288,
+          "sha256": "ee4b824e212e90a1e3f7983b01789307baba0f92952abf9b33fed56a04fa2536"
+        },
+        {
+          "file": "village-activities-a7cff378649e9ea7e478.pck",
+          "bytes": 3251064,
+          "sha256": "a7cff378649e9ea7e4780a5b30f7b2122bda02c9cef3b9ce263e2c24baa8dd42"
+        },
+        {
+          "file": "village-activities-0421b78790286e493428.pck",
+          "bytes": 3023396,
+          "sha256": "0421b78790286e4934281ec0f58334b10e39e1b44a75827b591479e3e0b4e5db"
+        },
+        {
+          "file": "village-activities-21e436173006fb0eff60.pck",
+          "bytes": 3010356,
+          "sha256": "21e436173006fb0eff60ed280831621af6eb07de259e47c3fc7a1db87454170a"
+        },
+        {
+          "file": "village-activities-1dbd11493147b30011de.pck",
+          "bytes": 3104392,
+          "sha256": "1dbd11493147b30011de40714c4fb6f4afbc8980596444462dd822be26def671"
+        },
+        {
+          "file": "village-activities-92f0c09d067b4e67e13a.pck",
+          "bytes": 2046012,
+          "sha256": "92f0c09d067b4e67e13ae2e668d98a402f4670b207885ba930dc2b90fd7b09c4"
+        },
+        {
+          "file": "village-activities-0e28cee7cbb47c56b7b2.pck",
+          "bytes": 2312412,
+          "sha256": "0e28cee7cbb47c56b7b2541153053eb4f623568e95b400a9e1cdbd33eba90f9b"
+        },
+        {
+          "file": "village-activities-98142976d1205aafd8e7.pck",
+          "bytes": 2437204,
+          "sha256": "98142976d1205aafd8e7afd70ace300ad073e824c5acd6b05eb340f0481632e0"
+        },
+        {
+          "file": "village-activities-77dca82bb5c2d8073a5d.pck",
+          "bytes": 2443060,
+          "sha256": "77dca82bb5c2d8073a5dca1f7fc5f12d766255cf029773a1e2f5fd738dde2909"
+        },
+        {
+          "file": "village-activities-35d28bc396f7617ec8c2.pck",
+          "bytes": 3735040,
+          "sha256": "35d28bc396f7617ec8c276aac21ea8a27a59b6175070e54f2d52fd9c8bc1f5d3"
+        },
+        {
+          "file": "village-activities-66441de2f18b186880b4.pck",
+          "bytes": 2234064,
+          "sha256": "66441de2f18b186880b4e10ca714b76cb6470be58244a0a7997fdb952d1b56cd"
+        },
+        {
+          "file": "village-activities-62c0709b8a8bc6061406.pck",
+          "bytes": 3730572,
+          "sha256": "62c0709b8a8bc6061406d66e604496403a5512aa6533984edf9179bacec5eb5d"
+        },
+        {
+          "file": "village-activities-aba7f99852025988f4ec.pck",
+          "bytes": 3603728,
+          "sha256": "aba7f99852025988f4ecb3133e1644acf70890700e330c3663521432c80a36f0"
+        },
+        {
+          "file": "village-activities-8cab4fadaade8f9bccfd.pck",
+          "bytes": 2727188,
+          "sha256": "8cab4fadaade8f9bccfd4f6faa1efb5d5ff762b24db65680710e199630c627b4"
+        },
+        {
+          "file": "village-activities-481ca208ca42380226db.pck",
+          "bytes": 2662888,
+          "sha256": "481ca208ca42380226db71a197d124ac65feeaa5f5e78590a5d5abfb96972619"
+        },
+        {
+          "file": "village-activities-668e2de3cf1094e464d0.pck",
+          "bytes": 2798988,
+          "sha256": "668e2de3cf1094e464d073e4ada01b5eb376415b240adb72404247d3005aa8f7"
+        },
+        {
+          "file": "village-activities-06e0a31fd1f8f0aa7d8e.pck",
+          "bytes": 3698672,
+          "sha256": "06e0a31fd1f8f0aa7d8e527269b2de71bc5470e9cea1c0d23e29b2edb0ced384"
+        },
+        {
+          "file": "village-activities-83c8bf12949a30f6fe89.pck",
+          "bytes": 3987964,
+          "sha256": "83c8bf12949a30f6fe8927bc74bb1bab7bd1ac6c34f1b98eb1f5120414e6b47e"
+        },
+        {
+          "file": "village-activities-d7c4b2f9f48ab209e00d.pck",
+          "bytes": 2492832,
+          "sha256": "d7c4b2f9f48ab209e00db0c7ffca7ad99e60add046735f96901fa4d8614b067a"
+        },
+        {
+          "file": "village-activities-24cfe2f4179e65a0a961.pck",
+          "bytes": 3882052,
+          "sha256": "24cfe2f4179e65a0a961c14437623f7229a6abbc2e250d41e4b60966edfa61aa"
+        },
+        {
+          "file": "village-activities-617692399b4ce2e3cda3.pck",
+          "bytes": 2392748,
+          "sha256": "617692399b4ce2e3cda38f1cba23e281fe31813d2b646c7b4aab63d92ca584ab"
+        },
+        {
+          "file": "village-activities-2a54a83e22c13ddd3b44.pck",
+          "bytes": 2142584,
+          "sha256": "2a54a83e22c13ddd3b442eefb3e952d86ed3c7898a8c36c158ff819bfd6f18c0"
+        }
+      ],
+      "village-entry": [
+        {
+          "file": "village-entry-db926e80fc167952adc8.pck",
+          "bytes": 3841960,
+          "sha256": "db926e80fc167952adc829d47f4abf17e7dac4cadb9e558153a757d3eeb3ebf9"
+        },
+        {
+          "file": "village-entry-6301079ecd60269b4477.pck",
+          "bytes": 3549356,
+          "sha256": "6301079ecd60269b447779d5d6b040256e3a1616b6ae56aac44141ac2fd427ec"
+        }
+      ],
+      "village-home": [
+        {
+          "file": "village-home-6dcce655ed9cadeeb9d9.pck",
+          "bytes": 3339072,
+          "sha256": "6dcce655ed9cadeeb9d984e120aa27ecd259395a0615a189c0ccd42bbc7ee75a"
+        },
+        {
+          "file": "village-home-42cd55dd63bb8a9473a1.pck",
+          "bytes": 2312412,
+          "sha256": "42cd55dd63bb8a9473a11161a8604ff4499e8c958c5fbb4be3c3c90ef5218b25"
+        },
+        {
+          "file": "village-home-897540d94555810e8126.pck",
+          "bytes": 2437204,
+          "sha256": "897540d94555810e81265928b94d1176b9f080404894b3a512b5ddf8387caa28"
+        },
+        {
+          "file": "village-home-2bceb1b92e941361ef9a.pck",
+          "bytes": 2443060,
+          "sha256": "2bceb1b92e941361ef9a83a39406aec50808ada8dff22c2ec091c764b75c971f"
+        },
+        {
+          "file": "village-home-b233e82231ebf1c32c04.pck",
+          "bytes": 2329396,
+          "sha256": "b233e82231ebf1c32c041358d7042599b2e1393209bea8dad4a34b7111a9c5e1"
+        },
+        {
+          "file": "village-home-82f8ff56016644414a13.pck",
+          "bytes": 3535332,
+          "sha256": "82f8ff56016644414a13fd89ce0e6e7f575b60dd4ee57e663fec89ed80e55c10"
+        },
+        {
+          "file": "village-home-bdf9283741a5b1e81aee.pck",
+          "bytes": 644180,
+          "sha256": "bdf9283741a5b1e81aeed460d9ce3a6b0ad8bd2dfab09a3c0d1d990d114c4b38"
+        }
+      ],
+      "village-panels": [
+        {
+          "file": "village-panels-52ab5106a82253418f27.pck",
+          "bytes": 2519676,
+          "sha256": "52ab5106a82253418f2750839a8a731211643943bb9527be3c5fea09750df304"
+        }
+      ],
+      "village-rooms": [
+        {
+          "file": "village-rooms-9a6816cc0d88f979fcf6.pck",
+          "bytes": 3757976,
+          "sha256": "9a6816cc0d88f979fcf66c0c6a66612a34dafccdb1e315193fe33223dfa44b43"
+        },
+        {
+          "file": "village-rooms-3ed39dce3769e6fb7b47.pck",
+          "bytes": 3037772,
+          "sha256": "3ed39dce3769e6fb7b475db9cca5cf08708e6c5122c571dec87ad2eff3a2fddf"
+        },
+        {
+          "file": "village-rooms-538ee77382b53b844599.pck",
+          "bytes": 2801764,
+          "sha256": "538ee77382b53b8445992d21db1007061e53253cd6cec9f41b398e4646af671f"
+        },
+        {
+          "file": "village-rooms-a09e72c57cde069fc545.pck",
+          "bytes": 3565388,
+          "sha256": "a09e72c57cde069fc545be7716ce3f6c6c7757b6a7d5fc879b680bb87984de9d"
+        },
+        {
+          "file": "village-rooms-d1db0589dc546850fc3a.pck",
+          "bytes": 2789356,
+          "sha256": "d1db0589dc546850fc3a9e0297b240d1a45ec9c6f84b3f272013adf7a90147d5"
+        },
+        {
+          "file": "village-rooms-bbe69c94de641c8f541c.pck",
+          "bytes": 3218540,
+          "sha256": "bbe69c94de641c8f541c020bd64679f70d554a826be44897029647933f803ed5"
+        },
+        {
+          "file": "village-rooms-c77352d3bd92b6297884.pck",
+          "bytes": 3229492,
+          "sha256": "c77352d3bd92b629788469ba1d7cacf0c97f7e597a29aa13ff7d9b89fb5ddf78"
+        },
+        {
+          "file": "village-rooms-910c1c47636063233965.pck",
+          "bytes": 3546968,
+          "sha256": "910c1c47636063233965a0bd36f17e355c73bf3249e6caa951476ea92ffcf5d7"
+        },
+        {
+          "file": "village-rooms-866b9bf88db8a7a07346.pck",
+          "bytes": 2999212,
+          "sha256": "866b9bf88db8a7a0734605048025c15ee6c26e3783de87b07dc5fadf98c97027"
+        },
+        {
+          "file": "village-rooms-cb8f4a73b05c2c2a199a.pck",
+          "bytes": 2895732,
+          "sha256": "cb8f4a73b05c2c2a199aef7cc3e2dfed414da64f4762a2dc31dfe75b2a13d9e1"
+        },
+        {
+          "file": "village-rooms-1d1bbddc42fee4ca688f.pck",
+          "bytes": 3125528,
+          "sha256": "1d1bbddc42fee4ca688fb1f487cb270655ebc86fcfc75911655fcc830551b1f2"
+        }
+      ],
+      "village-street": [
+        {
+          "file": "village-street-9887873a18141ba58b38.pck",
+          "bytes": 3153220,
+          "sha256": "9887873a18141ba58b38e37bfef5f3507f9324224370f18b42549f806bf9df8f"
+        },
+        {
+          "file": "village-street-157bca8318385df93e73.pck",
+          "bytes": 1544044,
+          "sha256": "157bca8318385df93e73f65100325a682611b2888df3ad8d61ee291173c4e56c"
+        },
+        {
+          "file": "village-street-0d38bd1e0897aa1e59f2.pck",
+          "bytes": 3837000,
+          "sha256": "0d38bd1e0897aa1e59f22d1c08ad3cbc794af372ac412777c2cfa419e00ae244"
+        },
+        {
+          "file": "village-street-ff8507e604df27ec97f9.pck",
+          "bytes": 3791448,
+          "sha256": "ff8507e604df27ec97f99b6fe890e9637b0dffaf1ea5373de60336c0c0a40995"
+        },
+        {
+          "file": "village-street-75656e29383aa4c31aa6.pck",
+          "bytes": 2952176,
+          "sha256": "75656e29383aa4c31aa670da2082fbbaf7cad4d6d3d1b605e0a8f41a109dcb55"
+        },
+        {
+          "file": "village-street-b9bf9af99ddaccbb25c2.pck",
+          "bytes": 3147080,
+          "sha256": "b9bf9af99ddaccbb25c22c9406071d4f8eb46975ccbc6385bba37e83219ca5a7"
+        },
+        {
+          "file": "village-street-d2ba9f1f6dbff4fdec40.pck",
+          "bytes": 3997360,
+          "sha256": "d2ba9f1f6dbff4fdec405f6393750ca21172fc4808870cb4c9e59ce6f2f520aa"
+        },
+        {
+          "file": "village-street-d2c794949dd95c9da8d6.pck",
+          "bytes": 2976060,
+          "sha256": "d2c794949dd95c9da8d66c1f475c6e8bb0f7aa8700ae4878ad6e48253be613c3"
+        },
+        {
+          "file": "village-street-095c72ae5eca17c5051c.pck",
+          "bytes": 3815972,
+          "sha256": "095c72ae5eca17c5051c717f447b8887a8fc6fd2f79f1385bb8baf489c2552ec"
+        },
+        {
+          "file": "village-street-719f22e98d067ec5c143.pck",
+          "bytes": 2630368,
+          "sha256": "719f22e98d067ec5c143b30b020e2d65272d8b7e2bdd4e66ddab34cb52457674"
+        },
+        {
+          "file": "village-street-7f5f94c1468d8d8b2093.pck",
+          "bytes": 3209852,
+          "sha256": "7f5f94c1468d8d8b20939bc691288dc6a0bf3ed9a4b37aee230c891f7e8ff31b"
+        },
+        {
+          "file": "village-street-159a42a31e0fddfbf2af.pck",
+          "bytes": 3933436,
+          "sha256": "159a42a31e0fddfbf2af511a4a14ea6cb3122074a3cbc19ca7a9360f4bd1a4d1"
+        },
+        {
+          "file": "village-street-96ed2c4e1c604034f828.pck",
+          "bytes": 3938816,
+          "sha256": "96ed2c4e1c604034f828029cc9956723558c92ae2b3486201bbd6483b9e068de"
+        },
+        {
+          "file": "village-street-f26a63a7f4e90381fb22.pck",
+          "bytes": 3725768,
+          "sha256": "f26a63a7f4e90381fb22ed19f19541315d3255af0de9e37eb70bf55af8b7e44a"
+        },
+        {
+          "file": "village-street-9b0cd321bbf2c50a86ea.pck",
+          "bytes": 3412196,
+          "sha256": "9b0cd321bbf2c50a86eaa1014d61f80f30622fc925d109a2f351cfb8b4124b6d"
+        },
+        {
+          "file": "village-street-5ecd69f8a87423a8f095.pck",
+          "bytes": 3704436,
+          "sha256": "5ecd69f8a87423a8f0953f58d85a2678bd0e215e6acc73e7173053ddb39b7137"
+        },
+        {
+          "file": "village-street-a9abbc2c6c309f074943.pck",
+          "bytes": 2733876,
+          "sha256": "a9abbc2c6c309f0749437f574ad47b0cf4fb6602109f800da4ae386c60f4e6e5"
+        }
+      ]
+    },
+    "compactHudSHA256": "aaa7b3d9406ed8ebfa465f489fd6d7d190ad93caa8fddabc4803b04467d0a6df",
+    "changedStartupPaths": [
+      ".godot/imported/book-paper.png-a97372d3df7e3aa98656d4af38723726.ctex",
+      ".godot/imported/cover.png-2f59e24862b9f19b1982ed6c13a4b76d.ctex",
+      ".godot/imported/directory-atlas.png-462a9bb9cf09a7236c332d95844b8b43.ctex",
+      ".godot/imported/onsen-ok-24.png-feb6e3eb8030b85b26e2c7087787786b.ctex",
+      ".godot/imported/opening-desk-720x1560.png-f1907204a83f461105179718dab4b39c.ctex",
+      ".godot/imported/preface-paper.jpg-02298c681bcf5a40c3fc108f3dcd1997.ctex",
+      ".godot/imported/preface-spread.png-5fe8d5edb9211f8750c940cade9d093a.ctex",
+      ".godot/imported/story-origin-open-540x960.png-6da341aa6e95d90525e1aa6a7cc2a93d.ctex",
+      ".godot/imported/wenchang-couple-bench.png-91f996c1e6ffc13b7f7e817e02f5f1f5.ctex",
+      "hongyuan/assets/round1/common/chapter_book/book-paper.png",
+      "hongyuan/assets/round1/common/chapter_book/book-paper.png.import",
+      "hongyuan/assets/round1/common/game_book/cover.png",
+      "hongyuan/assets/round1/common/game_book/cover.png.import",
+      "hongyuan/assets/round1/common/game_book/directory-atlas.png",
+      "hongyuan/assets/round1/common/game_book/directory-atlas.png.import",
+      "hongyuan/assets/round1/common/game_book/opening-desk-720x1560.png.import",
+      "hongyuan/assets/round1/common/game_book/preface-paper.jpg",
+      "hongyuan/assets/round1/common/game_book/preface-paper.jpg.import",
+      "hongyuan/assets/round1/common/game_book/preface-spread.png",
+      "hongyuan/assets/round1/common/game_book/preface-spread.png.import",
+      "hongyuan/assets/round1/common/game_book/story-origin-open-540x960.png.import",
+      "hongyuan/assets/w2/hainan/wenchang-couple-bench.png.import",
+      "hongyuan/assets/w2/shizuoka/onsen-ok-24.png.import",
+      "hongyuan/boot.gd",
+      "hongyuan/games/fireworks.gd",
+      "hongyuan/games/fireworks_pretrial.gd",
+      "hongyuan/games/onsen.gd",
+      "hongyuan/opening_book_copy.json",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/love_hud.gd",
+      "hongyuan/ui/opening_book.gd",
+      "shared/speech_bubbles.gd"
+    ],
+    "speechCompatibility": {
+      "resource": "shared/speech_bubbles.gd",
+      "sha256": "e2690ec37a4980005b0a48a84905839b300a5b2e72a1f3c8f85315bbf503d7a2",
+      "notes": "Estate text-only bubbles can omit the optional trailing icon."
+    }
+  },
+  "inlineAdvance1207": {
+    "workOrder": 7467838379,
+    "baseCommit": "ad485e2cd0d008629468fc7baff1137959d8241e",
+    "changedEngineResources": [
+      "shared/game_hud.gd"
+    ],
+    "sourcePath": "godot/shared/game_hud.gd",
+    "sourceSHA256": "aaa7b3d9406ed8ebfa465f489fd6d7d190ad93caa8fddabc4803b04467d0a6df"
+  },
+  "opening1207": {
+    "workOrder": 7473202212,
+    "acceptedArt": "d80304028fe357e57b1dd365f33fb91cbde60e3a",
+    "textureImportPaths": [
+      "hongyuan/assets/round1/common/chapter_book/book-paper.png",
+      "hongyuan/assets/round1/common/game_book/cover.png",
+      "hongyuan/assets/round1/common/game_book/directory-atlas.png",
+      "hongyuan/assets/round1/common/game_book/opening-desk-720x1560.png",
+      "hongyuan/assets/round1/common/game_book/preface-paper.jpg",
+      "hongyuan/assets/round1/common/game_book/preface-spread.png",
+      "hongyuan/assets/round1/common/game_book/story-origin-open-540x960.png"
+    ],
+    "changedEngineResources": {
+      "hongyuan/assets/round1/common/game_book/cover.png.import": "54fc8e786aefa8175a29319cf8981c09e76a06d475968d51caf83d42fb9fbf67",
+      ".godot/imported/cover.png-2f59e24862b9f19b1982ed6c13a4b76d.ctex": "58dd89681442b8686e1e827b948b877b8e5eca199cce3a373ee43d36dc1d434a",
+      "hongyuan/assets/round1/common/game_book/preface-paper.jpg.import": "079569abbbb5541b89a0cb4fb21facaa1fe1a3818991f5551147b27d72f0e9b4",
+      ".godot/imported/preface-paper.jpg-02298c681bcf5a40c3fc108f3dcd1997.ctex": "439256c8310c1b78cee07af1d511364e6c7d9441fce9c9ddf98905f3bdfeefb5",
+      "hongyuan/assets/round1/common/game_book/preface-spread.png.import": "c9ba935b3cb0013bd67e2e435d794816499091cbce97de5a6a0effc2fcd40106",
+      ".godot/imported/preface-spread.png-5fe8d5edb9211f8750c940cade9d093a.ctex": "54107ddfe5585d3847f8357a315ace1aa76f7a5e66ab9bdcb8abd94dafe47a97",
+      "hongyuan/assets/round1/common/game_book/directory-atlas.png.import": "9555bd40d2636267206d2c62bb9098450db3fb8d54a17fec90019380d9738df3",
+      ".godot/imported/directory-atlas.png-462a9bb9cf09a7236c332d95844b8b43.ctex": "227f5f92a4c48dd6c53c82d8fcbf280299371b7b9de881a9479f814bb2208272",
+      "hongyuan/assets/round1/common/game_book/opening-desk-720x1560.png.import": "ab34df27e338c62a81d48d57eceec3fc5806171b88e38e6b6da3b6e47ca11412",
+      ".godot/imported/opening-desk-720x1560.png-f1907204a83f461105179718dab4b39c.ctex": "d684165d6e71ea24ab2444a26a57e220073108e95ed0222e5b94a670b7c15229",
+      "hongyuan/assets/round1/common/game_book/story-origin-open-540x960.png.import": "83d5d0094d62d1fedcbcb204c04a1182035d14cb354debfa49cf5b52a92df8ab",
+      ".godot/imported/story-origin-open-540x960.png-6da341aa6e95d90525e1aa6a7cc2a93d.ctex": "5930b39fd7f314c66196eaecd902d506cd064841b81cac7d893edecd8cedeeb7",
+      "hongyuan/assets/round1/common/chapter_book/book-paper.png.import": "afd8cfcb9b2ca589cd94d8f41449434d9bb0995b85b9843ec890e3500e897aa6",
+      ".godot/imported/book-paper.png-a97372d3df7e3aa98656d4af38723726.ctex": "1a2ee5419331437a57bb29bde74103a717b8177528f2441887592029cce37d4b"
+    }
+  },
+  "dialogCompact_1211": {
+    "workOrder": "阿鱼 12-11 对话：所有对话框上下空太多、对白压住画面（在 Issue #2 上一包 tallwrap-1210 的基础上只收紧框高）",
+    "speechBubble": "说话气泡上下内边距 21→12 个 HUD 像素（左右不变，字号不变）",
+    "avatarCaption": "带头像和名字牌的对话框：最小高度 88→68，头像 44→38，名字牌 60×20→56×18，正文在框内上下居中，▼ 靠右下角收紧；正文起点和宽度不变，换行不变",
+    "narration": "底部旁白条：最小高 54→34、上下各留约 7；顶部旁白条：高 = 文字 + 14（最小 32）；文字在框内上下居中",
+    "hudPrompt": "底部提示条（HUD 提示条）高度 56→46 个 HUD 像素，下沿位置不变",
+    "registrationConsent": "登记处「工作人员」同意框：高度减 9，名字行和正文上移，底部边距 12→10",
+    "note": "story_caption_base 原来只有编译版（.gdc），这次按编译版逐像素还原成文本脚本后再改；还原版与原版在来电章头像框、来电/静冈旁白条上逐像素一致。",
+    "changedStartupPaths": [
+      "hongyuan/ui/story_caption_base.gd",
+      "hongyuan/games/registration.gd",
+      "shared/game_hud.gd",
+      "shared/speech_bubbles.gd"
+    ]
+  },
+  "coverBook_1211": {
+    "workOrder": "Issue #2 小克 12-11（7614229410）：书封去掉深色底、去掉封面「首页」按钮；其余翻开的书页逐屏核对",
+    "base": "compact-1211-6237cb0f1a52",
+    "cover": "书封改用透明底的 cover_cutout.webp（941×1672 抠图裁到书的外框 929×1632，无投影/描边/发光，书内像素取自原书封，内容不变），直接放在木纹桌面上；ui/opening_book.gd 优先读它，读不到时退回原 cover.png（原 cover.png 保留作后备）。网页端 index.book-cover.png 同步换成同尺寸（941×1672）透明底版本。",
+    "coverSize": "书封宽度 = min(原来按画面适配的宽度, 书页宽度的 80%)，在原书封区域内居中；原来在 393×852 上约占 98% 宽。",
+    "homeButton": "删除封面右上角的「首页」按钮（opening_book.gd 里 cover_home 整个去掉）；左上角房子按钮不动。序言页（第 1-3 页）页内的「首页」小字没动。",
+    "openPages": "序言页/目录页用的 story-origin-open-540x960.png 本来就是透明底，不需改；章节开篇书页（序章、上海、成都、来电、静冈、海南、香港共用 chapter_book/book-paper.png）自带暗褐色虚化底，仓库里没有透明版，本包未动（没有做虚化、羽化或加阴影），等品红底素材重新抠图。",
+    "note": "coverCutout_1209、uiFix_1210.cover 两条是界面改版时的记录，改动不在 compact-1211 底包里，现已移到 historyNotInThisBase；本条才是书封在包里的实际改动。",
+    "changedStartupPaths": [
+      "hongyuan/ui/opening_book.gd",
+      "hongyuan/assets/round1/common/game_book/cover_cutout.webp"
+    ]
+  },
+  "shanghaiNarration1208": {
+    "workOrder": "用户当面反馈 12-08",
+    "scene": "shanghai_street",
+    "speechBubbleGap": "气泡离头顶的距离 25→8 个设计单位（可见间距约 8 个 CSS 像素）",
+    "changedStartupPaths": [
+      "shared/speech_bubbles.gd"
+    ],
+    "note": "只有 speechBubbleGap 在当前包里（speech_bubbles.gd 的 GAP=8）；旁白黑底加深那一项不在包里，已移到 historyNotInThisBase。"
+  },
+  "historyNotInThisBase": {
+    "note": "这些条目是 12-09 到 12-11 界面改版（参考树 ui-fix-1211c，源码仓库提交 eb270bd2「reference only」）时写的记录。当前底包是 12-07 整包 + 只修遮挡，这些改动不在包里；按当时的原文保留，仅作历史参考，不要当成本包的内容读。核对依据：源码里没有 SPEECH_WIDTH_RATIO、HINT_IDLE_SECONDS、FIRST_BATCH_CHAPTERS，没有 shared/shanghai_street_ui.gd，也没有「正在加载游戏画面」。",
+    "entries": {
+      "unifiedUiBatch1_1209": {
+        "workOrder": "Issue #2 7542268249 / 7542430451 / 7542478817 / 7542536658 / 7542453854 / 7542558485",
+        "scope": "第一批页面：书封、章节页、目录/故事页、序章全部画面、上海开车/停车/手机聊天（成都以后和罗曼山庄留到下一轮，裳泓村不动）",
+        "cover": "书封页换新顶栏：圆形声音键 + 圆形回到书封键（书封页本身是首页，不显示回到书封），浏览器里右上分享；删掉「首页」文字按钮",
+        "chapterPage": "爱情篇章节页：删署名块，「进入游戏 / 返回目录」下移到离底部安全区约 24pt，换新顶栏",
+        "drive": "开车页换新顶栏和任务条（任务名「前往东方明珠」，不截断、不写 0/1），车的进度改为任务条下沿的金色细线 #ECC478，提示「左右滑动，换道避车」进旁白行",
+        "finaleSignature": "终章结算页最后一屏（继续下一篇之前）按钮上方加两行署名，字幕样式 12pt，无底框",
+        "speechBubbles": "序章和上海：白色圆角气泡（每行 12 字、最多 3 行、超长分页、尾巴指向说话人、头顶正上方）；想的句子进顶部想法条，旁白进旁白行；其余章节仍是旧气泡，未动",
+        "fillFrame": "画面铺满推到第一批页面：画框整屏显示，多出的屏幕区域用背景延展填满（程序镜像/拉伸，聊天页下沿渐暗），街道地面继续用透视地面",
+        "changedStartupPaths": [
+          "boot.gd",
+          "games/desk_intro.gd",
+          "games/drive.gd",
+          "player.gd",
+          "scene_runner.gd",
+          "ui/love_hud.gd",
+          "ui/opening_book.gd",
+          "ui/story_transition.gd",
+          "shared/fill_frame.gd",
+          "shared/game_hud.gd",
+          "shared/shanghai_street_ui.gd",
+          "shared/speech_bubbles.gd"
+        ]
+      },
+      "coverCutout_1209": {
+        "scope": "书封页：去掉书封图自带的深色方块底，书直接放在木纹背景上",
+        "how": "新增 hongyuan/assets/round1/common/game_book/cover_cutout.webp（941×1672，透明背景 + 很淡的投影，书内部像素取自原书封，内容不变）；ui/opening_book.gd 优先读它，读不到时退回原 cover.png。原 cover.png 贴图和网页端 index.book-cover.png 都没动。",
+        "outline": "书的外轮廓取自 GPT 交回的品红底版本（只用轮廓，不用它的画面）；与原图用特征点对齐（1314 个内点，等比缩放 1.943，无旋转）后切原图高清书封。",
+        "revert": "删掉 cover_cutout.webp，或把 opening_book.gd 里的 cover 读取改回只读 cover.png。",
+        "changedStartupPaths": [
+          "ui/opening_book.gd",
+          "assets/round1/common/game_book/cover_cutout.webp(新增)"
+        ]
+      },
+      "uiFix_1210": {
+        "workOrder": "Issue #2 7552889982（阿鱼 12-10 拍板 8 项）",
+        "prologue": "序章三处说话（R1-B01-MOTIVE、A0-1、A0-3）继续白色圆角气泡；desk_intro.gd 不再写死台词，按 copy.json 编号读原稿（每个 <br> 一句，句末句号照其他说话句去掉）：R1-B01 第3句去掉多出的「我想」，A0-1 换回原稿 A0-1（两句）。",
+        "taskName": "街道「上车」一步的任务条改为「前往东方明珠」（drive.gd 里 TASK_NAME，开车页和街道共用，不再写 0/1）；其余任务名过一遍，超过 8 个字的见 ui-fix-1210/TASK-NAMES.md，没有改动文案。",
+        "finaleLastPage": "终章结算页 2/2：删「by @阿鱼ayu_ 2026.12.04」行和白色字幕样式署名；新署名两行改信纸深褐（和正文同色）、靠右落款，紧跟正文末句；正文+落款在照片和按钮之间居中，按钮位置不变。",
+        "houseButton": "圆形房子键统一为「往上退一层」：游戏内→爱情篇书封；书封、故事页→开头动画首页；动画首页不显示；书封页加回房子键；目录页和章节页仍回书封。",
+        "cover": "书封去掉投影（书直接放在木纹底图上，无投影/描边/发光）：cover_cutout.webp 重做；网页端 index.book-cover.png 同步换成无深色底版本（经核对网页没有任何页面请求这张图）。",
+        "startup": "「欢迎来到苏七镇」启动页铺满：放下一批，本轮没动。",
+        "changedStartupPaths": [
+          "boot.gd",
+          "games/desk_intro.gd",
+          "games/drive.gd",
+          "ui/love_hud.gd",
+          "ui/story_transition.gd",
+          "assets/round1/common/game_book/cover_cutout.webp(重做)"
+        ],
+        "extraFiles": [
+          "index.book-cover.png（换成无深色底、无投影的透明封面）"
+        ]
+      },
+      "uiFix_1210b": {
+        "workOrder": "阿鱼 12-10 在对话里拍板（对 Issue #2 7555625538 的回复）",
+        "speechBubbles": "序章和上海的白色气泡：每行放宽到 15 字；按语气断行（在逗号、顿号、分号、冒号处断，各行尽量均匀，不留单个字在末行）；气泡里的话句末不加句号，其他符号保留。",
+        "taskBarGuideOnly": "只是「走到哪里」的引导步骤，任务条不写字、引导只在旁白行/提示行：G-DESK-APPROACH、G-DESK-FLOWERS、G-DESK-PHONE（来电书桌）、R1-COAST-WALK（万宁沿海边走）、HK-DEPARTURE-SECURITY（香港过安检）、A5-P1（去玩一会儿）、A6-P3（往出口走）、A4-P1（去钓鱼点位）、去港口街上看看、A4-B3（上船）、G-BOAT-SIT（坐到他身边）；以及香港读邮件一步。能跳过的步骤保留跳过：任务条只显示金色「任务 ▶▶」标签。",
+        "taskNames": "消除愁云 0/10；喂饱熊猫 0/3只；套圈 0/3只；海边钓鱼 0/5条（进度数字后面带单位，不加空格）。",
+        "completion": "钓鱼：钓满 5 条才出现「收竿」，没满只给「再钓一条」；套圈：套中 3 只就结束（原来是扔满 4 次）；愁云：消除 10 朵（原有，没改）；熊猫：喂饱 3 只（原有，没改）。",
+        "changedStartupPaths": [
+          "shared/speech_bubbles.gd",
+          "ui/love_hud.gd",
+          "games/care.gd",
+          "games/pandas.gd",
+          "games/ringtoss.gd",
+          "games/fishing.gd"
+        ]
+      },
+      "loadingCard_1210": {
+        "workOrder": "阿鱼 12-10 在对话里补充：加载卡片只保留一句「正在加载游戏画面」",
+        "loadingCard": "章节加载卡片（信封图那张）：去掉大标题「正在加载…」，下面一行统一为「正在加载游戏画面」（不再切换成「正在下载画面」「正在打开画面」「正在准备画面」）；右侧百分比和进度条保留；下载失败时仍显示「下载暂时中断」和两个按钮。苏七镇入口的加载卡片是同一个类，一并只显示这一句。",
+        "changedStartupPaths": [
+          "ui/content_overlay.gd",
+          "world_entry.gd"
+        ]
+      },
+      "callChapterNewLayout_1210": {
+        "workOrder": "阿鱼 12-10 在对话里：书桌那一屏画面下方不该有提示行，只留顶栏 / 旁白行 / 想法卡 / 气泡",
+        "scope": "来电章（call）切到新界面（player.gd FIRST_BATCH_CHAPTERS 加 call）：顶栏、任务条、顶部旁白行、气泡与上海同一套。成都、静冈、海南、香港、终章其余页仍是旧界面，没动。",
+        "careGame": "愁云小游戏：底部米色卡片（「往上拖动 Toretto 的爱心」+「已消除 x/10」）保留在下方（阿鱼 12-10：那条任务就是放在下方的）；任务条显示「消除愁云 0/10」；结束时的「终于结束了」「A3-3b」走旁白行。",
+        "songGame": "唱歌小游戏：画面里的「听懂了 x / 5 句」去掉，进任务条（听懂了 0/5句）。",
+        "buttonCaption": "带说明字的按钮页（来电章 G-19 / A3-2t）：旧的深色描边框去掉，说明字进顶部旁白行，「继续」留在下方操作区（game_hud.gd set_continue 增加 caption 参数，只对新界面生效）。",
+        "stillOld": "call、desk_chat、moments 三个小游戏是编译好的脚本，不在可改清单里，画面里自带的旧元素没动：接电话页顶部的想法卡（带表情的旧方框）、聊天页下方的「轻点继续 · 下滑回看」条、朋友圈整页。",
+        "changedStartupPaths": [
+          "player.gd",
+          "scene_runner.gd",
+          "ui/love_hud.gd",
+          "shared/game_hud.gd",
+          "games/care.gd",
+          "games/song.gd"
+        ]
+      },
+      "guideSkip_1210": {
+        "workOrder": "阿鱼 12-10 在对话里：愁云指引放回下方；引导步骤保留跳过；哪些是引导步骤",
+        "skip": "引导步骤（任务条没有名字）能跳过时，任务条只显示金色「任务 ▶▶」标签，保留跳过；不能跳过的步骤不显示任务条。",
+        "changedStartupPaths": [
+          "games/care.gd",
+          "ui/love_hud.gd"
+        ]
+      },
+      "uiRound2_1211": {
+        "workOrder": "Issue #2 7572992771（统一界面第二轮：字号 / 气泡 / 想法泡 / 任务栏 / ▶▶ / 书页，阿鱼 12-10 定）",
+        "scope": "序章、上海、来电（新界面章节）和共用的章节故事书；成都、静冈、海南、香港、终章界面不动；来电章编译脚本（call、desk_chat、group_chat、moments、offer）不动；copy.json 不动",
+        "fonts": "新界面章节只留三级字：书页标题 26pt、书页正文和按钮 17.5pt、场景里的字 15pt（pt = iPhone 像素，设计单位 = pt×1.37）",
+        "speechBubble": "说话气泡：奶油纸色无描边、圆角约 10pt、15pt、左对齐、每行最多 10 字（阿鱼 12-10 看图后限长，单子原写 15 字）、最多 3 行、超长按点击分页、尾巴指向说话人、逐字 12 字/秒；剧情和点路人问答点一下翻下一句，逐字中点一下先显示整句，路人闲聊停约 2 秒自动下一句；回复里去掉「阿鱼：」",
+        "thoughtBubble": "头顶想法泡：黑 59% 底、白字 15pt、圆角约 12pt、无名字无头像，按屏幕中线偏左/右 3/4 放，距屏幕边 12pt，尾巴两个圆点（大 r5pt、小 r3pt），12 字/秒；顶部想法条删除",
+        "oneKindOfText": "旁白、操作提示、想法泡、说话气泡同一时间只出一种，新的顶掉旧的",
+        "narration": "旁白和提示放在底部居中、摇杆上方（旁白黑 45%、提示黑 33%、圆角约 9pt、「」包整句），旁白 18 字/秒，点一下显示整句，提示约 3 秒淡出，状态变化再出现",
+        "taskBar": "任务栏只在有明确目标的步骤出现（开车、计数小游戏），第二行居中，只写名字和进度（做一次的写 0/1），完成时数字变金色 #ECC478，开车保留金色距离线",
+        "driveDoneHold": "开车停稳后停留 1 秒（DONE_HOLD_SECONDS），让任务栏 1/1 变金、提示显示「已停进右侧车位」，再进入下一步",
+        "skipButton": "▶▶ 独立的圆形按钮放在右下，一步停留 10 秒后出现（开车 15 秒），点击区域不小于 44pt，不再放在任务栏里",
+        "storyBook": "共用章节故事书：书页铺满屏幕；章节标题和「第 X 章」只在第一页，后几页只有正文并上移；翻页约 0.6 秒",
+        "changedStartupPaths": [
+          "games/care.gd",
+          "games/drive.gd",
+          "scene_runner.gd",
+          "ui/chapter_book.gd",
+          "ui/love_hud.gd",
+          "shared/game_hud.gd",
+          "shared/shanghai_street_ui.gd",
+          "shared/speech_bubbles.gd"
+        ]
+      },
+      "hintIdleDriveClear_1211b": {
+        "workOrder": "阿鱼 12-10 对话：开车时提示和 ▶▶ 挡住车和车位；操作提示不用一直在，空闲时再出现",
+        "idleHint": "操作提示（kind=hint）出现约 3 秒后淡出（原有）；状态换了一句仍会再出现；玩家 8 秒（HINT_IDLE_SECONDS）没碰屏幕，淡出的提示再出现一次，之后每空闲 8 秒再出现。旁白不受影响。",
+        "driveClear": "开车页：提示条放到屏幕最下面（离底约 33 单位），不再压车和右侧车位；▶▶ 放到左下，不盖右侧车位。其他页面位置不变。",
+        "changedStartupPaths": [
+          "games/drive.gd",
+          "ui/love_hud.gd",
+          "shared/game_hud.gd",
+          "shared/shanghai_street_ui.gd"
+        ]
+      },
+      "widthBubbleSettlementFill_1211c": {
+        "workOrder": "阿鱼 12-11 对话：气泡每行字数按宽度来（选 50%）；钢笔页各章都改",
+        "bubbleRows": "说话气泡 / 头顶想法泡每行字数 = floor((可用宽度×0.5 − 2×18)/21)，限 8–14；手机上（界面按 540 宽排版再整体缩放）≈ 10 字，和上一版一致；比例是常量 SPEECH_WIDTH_RATIO。",
+        "settlementPage": "钢笔页（各章结算页，chapter_settlement.gd）：标题 24（26pt）、正文和按钮 16（17.5pt），终章那一页文字也归到 16；背景、点按区和淡出铺满整个屏幕；上海钢笔页进入铺满屏幕的画框（不再 9:16 黑边）。成都及以后各章的页面字号同步改，但它们的画框还没铺满，等进入新界面时一起。",
+        "changedStartupPaths": [
+          "hongyuan/ui/chapter_settlement.gd",
+          "shared/speech_bubbles.gd",
+          "hongyuan/scene_runner.gd",
+          "hongyuan/player.gd"
+        ]
+      },
+      "shanghaiNarration1208.narrationShadow": "旁白黑底加深：中心不透明度 0.40→0.80，深色平台拉宽（0.28→0.42、0.62→0.78），颜色略压黑，边缘仍羽化"
+    }
+  },
+  "sinceRelease1207_inThisBase": {
+    "note": "当前底包 = release-1207 整包可编辑文件（提交 19e45a63）之上的这几次提交；每次的详细说明在 Issue #2 对应回帖里。",
+    "commits": [
+      "60790292 wip: fill screen (boot/book/player/runner/settlement/hud insets)",
+      "41b53d7f occlusion: drive route card, header/flower, prev-button gap, hud spacing, drop 阿鱼 viewpoint badge",
+      "48cfcc12 occlusion: video-call bg edge-stretch (no duplicated buttons), song counter lift",
+      "e69f39f4 bubble: restore 12-04 padding (14 stage units) around speech bubble text",
+      "a77b8d29 restore godot/shared/story_guidance.gd (unreferenced base file removed by mistake in 60790292)",
+      "996c2139 气泡按标点断行并避开温泉后排人物；高屏底部旁白条和提示条贴舞台底边；取消回忆视角标签",
+      "ee0c7f22 Compact every dialogue box (compact-1211)",
+      "cee2703c 书封换透明底、限宽，去掉封面右上「首页」按钮 (cover-1211)",
+      "9571c01a 序言页去掉「首页」点击区和小字 (preface-1211)",
+      "7d72d68c 章节开篇书页和终章寄语页换透明底书页图，垫木纹桌面 (chapterbook-1211)"
+    ]
+  },
+  "prefaceHome_1211": {
+    "workOrder": "阿鱼 12-11 对话（对 Issue #2 7616056778 的回复：序言页的「首页」也去掉；build.json 过期记录整理一遍）",
+    "prefaceHome": "序言页（第 1–3 页）页内的「首页」点击区和「首页」小字删除（opening_book.gd 的 preface_home 整个去掉，_go_home 一并删除）；封面右上角的「首页」上一包已删。左上角房子按钮不动。ui/opening_book.gd 的 home_requested 信号保留声明（boot.gd 仍连着它），现在没有地方发出。",
+    "buildRecordTidy": "build.json：10 条界面改版记录和 shanghaiNarration1208 里的旁白黑底一项移到 historyNotInThisBase（原文保留，没有删）；新增 sinceRelease1207_inThisBase 列出本包里 12-07 之后的提交。",
+    "changedStartupPaths": [
+      "hongyuan/ui/opening_book.gd"
+    ]
+  },
+  "chapterBookCutout_1211": {
+    "workOrder": "Issue #2 小克 12-11（7618514958）：章节开篇书页换透明底（素材 assets/cover-1211 分支 chapter_book/book-paper_cutout.png）",
+    "base": "preface-1211-f2b7f5fcf8f6",
+    "art": "godot/hongyuan/assets/round1/common/chapter_book/book-paper.png 换成小克抠好的透明底版本（852×1846，尺寸和书的位置与原图一致，一个字节没改）。序章到香港 7 屏的章节开篇书页和终章「制作人寄语」页共用这张图。",
+    "desk": "新增 hongyuan/ui/book_desk.gd：把封面/序言/目录用的同一张木纹桌面（opening-desk-720x1560.png，同一块取景区）垫在书页后面；屏幕比 9:16 更宽时（如 375×603）向两侧铺到屏幕边，不再露出后面的游戏画面。chapter_book.gd 和 story_transition.gd（终章寄语页）原来先画一块深褐色矩形（#351b16 / #503227）再画书图，现在改成画这张桌面。",
+    "loading": "book-paper.png 在启动包里是原样 PNG 文件，两处加载（chapter_book.gd 的 _opening_asset、story_transition.gd 的 _texture）先直接读这个文件；因为启动包里旧的导入缓存仍是带暗褐色底的那张，而这里没有 Godot 可重新导入。源码里仍是同名文件，重新导入后启动包里就没有原样文件，代码自然走导入贴图。",
+    "weight": "启动包比上一包大约 2.5 MB（原样 PNG）；旧的导入缓存还在包里，可在之后压图时一并去掉。",
+    "openingPrologue": "序章不弹章节开篇书页（player.gd 对 prologue 和 finale 不弹），所以序章没有可截的故事书页；序章用的是书桌开场画面。",
+    "changedStartupPaths": [
+      "hongyuan/ui/chapter_book.gd",
+      "hongyuan/ui/story_transition.gd",
+      "hongyuan/ui/book_desk.gd",
+      "hongyuan/assets/round1/common/chapter_book/book-paper.png"
+    ]
+  },
+  "loveCompression_1212": {
+    "workOrder": "Issue #2 小克 12-12（7643407702）压图第二步：爱情篇全量压图，山庄底图不压",
+    "plan": "review/love-compression-1207（Godot 有损 0.8）；按 D6 方案把 100 张里的 71 张换成压缩贴图；28 张当前源码里找不到文本引用的原样保留（不压缩、不删除）；另 1 张 guest-03-08.png 也保留原图（D6 压缩把它从 1199×1312 缩到 1079×1181，选形象页按像素区域切这张图，会切错）",
+    "swappedImages": 71,
+    "keptOriginalImages": 29,
+    "groupBytes": {
+      "call": [
+        24234756,
+        8935780
+      ],
+      "chengdu": [
+        7484304,
+        5594048
+      ],
+      "finale": [
+        48049432,
+        41493432
+      ],
+      "hainan": [
+        11748260,
+        6190340
+      ],
+      "hongkong": [
+        35552692,
+        19065924
+      ],
+      "love-core": [
+        39414356,
+        34148740
+      ],
+      "shanghai": [
+        12974244,
+        5012132
+      ],
+      "shizuoka": [
+        31467244,
+        15090700
+      ]
+    },
+    "untouched": "estate、world、world-shared、world-media、village* 全部不动；山庄迎宾院/后花园底图保持原图",
+    "changedContentPaths": [
+      "call-26d605544d7850c44a00.pck",
+      "call-27aaadbdebe24d0af115.pck",
+      "call-814464530c80043a1e51.pck",
+      "call-afabb39471df148e4488.pck",
+      "call-bab23d080866a897ec31.pck",
+      "call-bd69b36b95f66b45af04.pck",
+      "call-cd6bb9ab0ebc07ccf58e.pck",
+      "chengdu-464f0c627f974f120541.pck",
+      "finale-38826e857df3777fe780.pck",
+      "finale-4a13bbb895099618f051.pck",
+      "finale-6ae365ebc05885bee7d7.pck",
+      "finale-cc0ee7d9c5f49ff48f14.pck",
+      "hainan-3916ace6ba5626d2efae.pck",
+      "hainan-a0b093781b1dd77109e8.pck",
+      "hainan-e25508d0d100867e7186.pck",
+      "hongkong-284844fcfefa0831bcf5.pck",
+      "hongkong-6b144bdd401099288c5d.pck",
+      "hongkong-86b15fe712f94a01421b.pck",
+      "hongkong-a0660de1902305cecfb2.pck",
+      "hongkong-adc3ce4999713e8f1c2f.pck",
+      "hongkong-b7787ed08d8955337b02.pck",
+      "hongkong-cf7fdd72b3f75ee71106.pck",
+      "hongkong-f0443061b3ea421fe5fd.pck",
+      "love-core-221966ddf9bc8cb3f5f2.pck",
+      "love-core-7c1e0c495b72616b6f8e.pck",
+      "love-core-91ab18207db677494397.pck",
+      "love-core-ac624d80fdc8340add7a.pck",
+      "love-core-c655ebbbfcbad7e3d5eb.pck",
+      "love-core-fb87681bc3cee3b3369a.pck",
+      "love-core-ffc2e08209d57b87e1a4.pck",
+      "shanghai-7389e7767c4b8bc1a1e6.pck",
+      "shanghai-78d74048c01fee200528.pck",
+      "shanghai-8e343217991c6d401433.pck",
+      "shanghai-b98636bfe70aab3ce1fc.pck",
+      "shizuoka-01bdef112e99c0243862.pck",
+      "shizuoka-0a9d501102e4973e7e9e.pck",
+      "shizuoka-421f295202bb22b7394d.pck",
+      "shizuoka-9d6453070db6c32d0ec0.pck",
+      "shizuoka-b27866595015027c4cbc.pck",
+      "shizuoka-bead9bee1a797fd09cdd.pck",
+      "shizuoka-bf4f222587611919a659.pck",
+      "shizuoka-e30a0f290c8b659d0606.pck",
+      "shizuoka-f8676ad7d5807e2e87e8.pck"
+    ],
+    "note": "内容包只替换同路径的导入贴图（.ctex），贴图路径、文案、玩法、界面样式不变；启动包内嵌清单随之更新。",
+    "keptOriginalBecauseSizeChanged": [
+      "hongyuan/assets/w2/finale/launch/guest-03-08.png"
+    ]
+  },
+  "punctuationFix_1212": {
+    "workOrder": "Issue #2 小克 12-12（7643407702）：先修山庄 PUNCTUATION 报错",
+    "cause": "12-10 气泡断行改动（996c2139）删掉了 speech_bubbles.gd 的 const PUNCTUATION，estate_shared_ui.gd:413 还在引用，wedding.gd 编译失败",
+    "fix": "补回常量（原值），气泡自己的断行不用它，断行效果不变",
+    "changedStartupPaths": [
+      "shared/speech_bubbles.gd"
+    ],
+    "sourceCommit": "a30c38db（分支 fix-punctuation-1212）"
+  },
+  "bookPaperSlim_1212": {
+    "workOrder": "Issue #2 小克 12-12（7643407702）：清掉上一单留下的约 2.5 MB 旧书页贴图",
+    "what": "启动包里 chapter_book/book-paper.png（2,519,469 字节，12-11 的透明底书页）改成导入贴图：旧的 73 KB 导入缓存（暗褐色底、已不用）换成同一张透明底图的压缩版（有损 0.8，约 70 KB，透明通道无损），并去掉原样 PNG",
+    "effect": "启动包 18,214,328 → 约 15.7 MB；代码里「没有原样 PNG 就走导入贴图」的分支本来就在（chapter_book.gd、story_transition.gd），源码和源图不动",
+    "changedStartupPaths": [
+      ".godot/imported/book-paper.png-a97372d3df7e3aa98656d4af38723726.ctex",
+      "hongyuan/assets/round1/common/chapter_book/book-paper.png（从包中去掉）"
+    ]
+  },
+  "previewDirectory": "preview-1212-love-slim-0a433149eae7/"
+}
