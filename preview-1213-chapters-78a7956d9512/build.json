@@ -1,13 +1,13 @@
 {
-  "packageId": "love-desk-safe-1213-b672755bc057",
-  "displayVersion": "12-12 · 书封与安全区",
-  "fingerprint": "b672755bc057",
-  "sha256": "b672755bc05761c4f5cea95509a4bd5d05ef062a9cd1c404abb1e549931cf918",
-  "source": "d6a290e1320fbac26b164cb4e89d6df12c43ffe2+parking-r03-b39a59e2fd86+estate-entry-b3d070e7aef2+love-final-1371280a5379+final-review-5710acd05e64+archive-and-finale-f166e536c5dd+finale-bridge-ca581c058b46+chapter-directory-8b51ef7b3ee0+opening-book-edeb2306a53a+book-page-turn-e271440615f0+animated-home-book-039d3abb9924+startup-recovery-239dd17baef7+estate-directory-welcome-5330c5f89644+global-ui-67b4ed93ac09+book-opening-0cb4a6693ba5+book-navigation-9e0a3f5d4367+directory-opening-0227f5e688b3+book-half-turn-and-card-layout-c47e350a662e+estate-r16-84aac29c0d4f+village-c686fbede26b+shared-release-step1+love-d6-34ee17ab6580+release-1205+d6-c3a3ad33d013+estate-6b69dff02029+village-dd089af44b66",
-  "startupBytes": 15957968,
+  "packageId": "love-chapters-1213-78a7956d9512",
+  "displayVersion": "12-13 · 顶部旁白渐隐",
+  "fingerprint": "78a7956d9512",
+  "sha256": "78a7956d951225b96e12081d76bfc159a6fde25e03062a3d17ddecc8ae5267cb",
+  "source": "7dd81659fe28859fe091efed1fe83d1724d98c49 + review/love-chapters-1213/overlay",
+  "startupBytes": 16115504,
   "packs": 186,
-  "deliveryPath": "review/candidate/latest/",
-  "targetBranch": "review/cover-desk-safe-1213",
+  "deliveryPath": "review/preview-staging/preview-1213-chapters-78a7956d9512/",
+  "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
     "opening": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "8e76b8c28458",
-  "parentSHA256": "8e76b8c2845810e93109d837f90a565090102160b969292ae3ff317a8ae230d6",
-  "parentPackageId": "love-cover-safe-1212-8e76b8c28458",
-  "entryBuild": "A-b672755bc057-desk-safe",
+  "parentFingerprint": "80810d6b9bf9",
+  "parentSHA256": "80810d6b9bf9f52e749c5851547b49f1573958e03fddb7fc4af45ab92f4288df",
+  "parentPackageId": "love-chapters-1213-80810d6b9bf9",
+  "entryBuild": "A-78a7956d9512-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,6 +1102,58 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "preview-1213-desk-lean-b672755bc057",
-  "reusedSiteFiles": 165
+  "previewDirectory": "preview-1213-chapters-78a7956d9512",
+  "reusedSiteFiles": 165,
+  "deployed": false,
+  "chapterOrder1213": {
+    "issueComment": 7669564187,
+    "baseCommit": "b9a004f1e18bc2b3e9e3dcafeb688ad9dbda21c3",
+    "changedStartupPaths": [
+      "hongyuan/chapters/call.json",
+      "hongyuan/chapters/chengdu.json",
+      "hongyuan/chapters/finale.json",
+      "hongyuan/chapters/hainan.json",
+      "hongyuan/chapters/hongkong.json",
+      "hongyuan/chapters/prologue.json",
+      "hongyuan/chapters/shanghai.json",
+      "hongyuan/chapters/shizuoka.json",
+      "hongyuan/copy.json",
+      "hongyuan/games/desk_intro.gd",
+      "hongyuan/games/finale.gd",
+      "hongyuan/player.gd",
+      "hongyuan/scene_migrations.json",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/chapter_book.gd",
+      "hongyuan/ui/love_hud.gd",
+      "hongyuan/ui/story_caption.gd",
+      "hongyuan/ui/story_transition.gd",
+      "shared/speech_bubbles.gd"
+    ],
+    "localContentChunks": 21,
+    "referenceMapping": "Unchanged from b672755bc057",
+    "screenshots": "review/love-chapters-1213/screenshot-checklist.md (parent)"
+  },
+  "titleWrap1213": {
+    "issueComment": 7672226031,
+    "baseCommit": "bc8f9e0d9e4437ba2ebe2f74cddb9505fdb0813f",
+    "changedStartupPaths": [
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/chapter_book.gd",
+      "hongyuan/ui/story_caption.gd"
+    ],
+    "unchangedEntryCount": 372,
+    "referenceMapping": "Unchanged from 211cdfe2e417"
+  },
+  "captionFade1213": {
+    "issueComment": 7674536022,
+    "baseCommit": "7dd81659fe28859fe091efed1fe83d1724d98c49",
+    "changedStartupPaths": [
+      "hongyuan/player.gd",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/story_caption.gd",
+      "hongyuan/ui/story_caption_base.gd"
+    ],
+    "unchangedEntryCount": 371,
+    "referenceMapping": "Unchanged from 80810d6b9bf9"
+  }
 }
