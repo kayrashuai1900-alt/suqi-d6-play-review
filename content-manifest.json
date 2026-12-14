@@ -1,1 +1,978 @@
-{"schema": 1, "mode": "remote", "source": "3e1f83b785544f19dbe25c7a223ff14e63ae38bc", "baseUrl": "./content/", "development": false, "groups": {"prologue": [], "call": [{"file": "call-1f136ce740fb97aef35b.pck", "bytes": 2723084, "sha256": "1f136ce740fb97aef35b198c55d208b0d68a100ee4d971bb42a84a511a31bd9f"}, {"file": "call-64d92ce652860f9aaf87.pck", "bytes": 3635872, "sha256": "64d92ce652860f9aaf8760fea95ac0ca0305f0b9723191c478a44e8e4a960368"}, {"file": "call-aa704fc89a3dd3a7ab96.pck", "bytes": 3302824, "sha256": "aa704fc89a3dd3a7ab969a9183ca2f3caa02d7bc3670af907acc303cadde1a2d"}, {"file": "call-174b9d4e247b51c79cbe.pck", "bytes": 3541332, "sha256": "174b9d4e247b51c79cbe263f5adc1f4a25d5622eaeb965593e24fb4cafc4f145"}, {"file": "call-d1028071c73fc25ef428.pck", "bytes": 3533364, "sha256": "d1028071c73fc25ef42801c4f18d357a51edb7500c0ea793217b9a4a9ff07ff7"}, {"file": "call-b4122161a0d31f7c0dae.pck", "bytes": 2386576, "sha256": "b4122161a0d31f7c0daefd70932dcb872970817394ba9da46908552ce0662562"}], "chengdu": [{"file": "chengdu-f8376b2386836fbad60b.pck", "bytes": 2683912, "sha256": "f8376b2386836fbad60b617c64f2a557a940a480ebfe8cba94fe567801a7ebb6"}, {"file": "chengdu-26bb59446e1a32a968a0.pck", "bytes": 3267640, "sha256": "26bb59446e1a32a968a00e9f25ee95817ced37f755e026bbbe4b3c47c6fff5f5"}], "estate": [{"file": "estate-13e13b8afdf1a2bca112.pck", "bytes": 1828, "sha256": "13e13b8afdf1a2bca1121c13a97cab5f13617d5e2afab6594bb7d928fb6c67a9"}], "finale": [{"file": "finale-869893e7a0abfa6dda5d.pck", "bytes": 3873604, "sha256": "869893e7a0abfa6dda5d5231255b16915b3e746b1e77678d5407fcb7b8e5bbe3"}, {"file": "finale-91f3cded8c153aae6cb3.pck", "bytes": 2710564, "sha256": "91f3cded8c153aae6cb390a0005e0052de019485092b47a5b07e6258df894b85"}, {"file": "finale-c8248d702fdd84a607ef.pck", "bytes": 3970692, "sha256": "c8248d702fdd84a607ef2caae798c46d2a988f2269025bd225bb9f63bb8e341f"}, {"file": "finale-133a5340f841513378ac.pck", "bytes": 2758916, "sha256": "133a5340f841513378aceb97d60d829238608758c7a713fb006c685ac9350b11"}, {"file": "finale-ed59466ed8c576be972a.pck", "bytes": 2666964, "sha256": "ed59466ed8c576be972afc696966a2b430c2f132cbd289346a52d09484e9974a"}, {"file": "finale-8b56c3bdde5e11fcbe6e.pck", "bytes": 2556084, "sha256": "8b56c3bdde5e11fcbe6e09ed92593da24bd22cc30674360795350c3d68346d9b"}, {"file": "finale-0ba9d700d2871b2e8f7c.pck", "bytes": 1850632, "sha256": "0ba9d700d2871b2e8f7ce83804edd3f4f5cbeec175e8fa79e4650d8f09e15f6e"}, {"file": "finale-dc5ae583b1e08b09921c.pck", "bytes": 3980444, "sha256": "dc5ae583b1e08b09921c5ff9938ed146f17a7d3f65d696f407a19049f432058e"}, {"file": "finale-6d12fd9de23c8c5e6724.pck", "bytes": 1254628, "sha256": "6d12fd9de23c8c5e6724e233ecbb2e00f689f142a01d768131c8ffc83a6c5de3"}], "hainan": [{"file": "hainan-1c3b384caf3ba035bddb.pck", "bytes": 3105880, "sha256": "1c3b384caf3ba035bddbeb0c3ff39933b7b148855934cd629abde13260b71cf4"}, {"file": "hainan-eee1b3d868fffa545b44.pck", "bytes": 2666540, "sha256": "eee1b3d868fffa545b443296ad7a0bc5a10c6cf862867cf20577623736d2e344"}], "hongkong": [{"file": "hongkong-303a140e84dfd384b611.pck", "bytes": 3469688, "sha256": "303a140e84dfd384b611fed83aeffbb685cb76dc8f17442fdb0352c07da942ae"}, {"file": "hongkong-2848de080fd20fafcb5e.pck", "bytes": 2407384, "sha256": "2848de080fd20fafcb5e7db3e805a37e1b55d925b93c1271ff60216a4705331a"}, {"file": "hongkong-251d5abfefd34385496a.pck", "bytes": 2202420, "sha256": "251d5abfefd34385496a1770419faa85ea9d205b3d34d029b46c209e403118ee"}, {"file": "hongkong-d67db09cd5fada8bb475.pck", "bytes": 2246772, "sha256": "d67db09cd5fada8bb4758361a0c9baa28f2e4d45d7f27b2d984218b4917f50f1"}, {"file": "hongkong-715be090eb3da4e48429.pck", "bytes": 2820516, "sha256": "715be090eb3da4e484291de18883ed4ab2a6642d20ad89bd171841fd04f051dd"}, {"file": "hongkong-6eb9a46ea6f111832129.pck", "bytes": 3791624, "sha256": "6eb9a46ea6f111832129273d5a796740d08472b3f34134bfef8b08b5249be972"}, {"file": "hongkong-9aecc050f6151f0ed880.pck", "bytes": 2693716, "sha256": "9aecc050f6151f0ed88012b58d445d07ab11b336c87abac91ef789deebf6aae0"}, {"file": "hongkong-4c7a3f9760c440633481.pck", "bytes": 3761560, "sha256": "4c7a3f9760c44063348158acf397e99335086c171900d7a2fc0c66502c01fe48"}, {"file": "hongkong-8c9e1fa3ed608668d30a.pck", "bytes": 2375452, "sha256": "8c9e1fa3ed608668d30a1f94e45bb2fdd9d1208f0e07cc67845f6e08c5ea0600"}], "love-core": [{"file": "love-core-2a8dea68b7a1b9e1c799.pck", "bytes": 3826248, "sha256": "2a8dea68b7a1b9e1c799c76e59bb27518a0972682399225e35a701ad385fd2a3"}, {"file": "love-core-514a0c8d780bc0488035.pck", "bytes": 3969264, "sha256": "514a0c8d780bc0488035e4b6b3ade249482ee8fc29717639643e85b23528c8e6"}, {"file": "love-core-f084b8d84dcc1e2524ec.pck", "bytes": 3949676, "sha256": "f084b8d84dcc1e2524ec9fcea6509ce46005699b9a73f6d53d18f4ce9a1971f6"}, {"file": "love-core-05dd220916cd8a46cc44.pck", "bytes": 3965156, "sha256": "05dd220916cd8a46cc44b96492cb32a0ab384207d0734bdb9f9f836c2ba6d3e2"}, {"file": "love-core-f2f330ad6a910af3dccd.pck", "bytes": 3581676, "sha256": "f2f330ad6a910af3dccd5892092f1a0db606104fa2bf71d9d5232d50da8dd33a"}, {"file": "love-core-31a90434c260a1426d8e.pck", "bytes": 3357560, "sha256": "31a90434c260a1426d8e7c96d4462f18bb74f1e21acc087cc479937213a8eb86"}, {"file": "love-core-2a26f81f6f4c463ce378.pck", "bytes": 3515016, "sha256": "2a26f81f6f4c463ce378e504f3d61621826b758134419cf4b868eea53d0c3542"}, {"file": "love-core-8572f8669022797a3da0.pck", "bytes": 3852720, "sha256": "8572f8669022797a3da04b4f094eb55a3571f229165cb9db7ac31817053b0b75"}, {"file": "love-core-5059dd02fb8adb476dba.pck", "bytes": 3843376, "sha256": "5059dd02fb8adb476dbadb3fd991b5570adcce37d434e47bac8459e739bcc4da"}, {"file": "love-core-cd777c7129ed8756e40c.pck", "bytes": 3013252, "sha256": "cd777c7129ed8756e40cba8d145547c9e6fc03ac7fdbd7e7e6a07d9bb8400ef3"}, {"file": "love-core-6fb579fe1da9d0b771e5.pck", "bytes": 1969308, "sha256": "6fb579fe1da9d0b771e5bd97014a91545a5fdf8396636d143739838336f55094"}], "shanghai": [{"file": "shanghai-a7763f56aebebfd89564.pck", "bytes": 2845700, "sha256": "a7763f56aebebfd8956481d7ec76aeb4363bac39caca3dacc1362a8a81db49e1"}, {"file": "shanghai-e5fdfad375e21005d272.pck", "bytes": 3391412, "sha256": "e5fdfad375e21005d2726bf2cc0b5dc1888a2e84c637f322886d7012b91000f5"}, {"file": "shanghai-645152c0924c9012775b.pck", "bytes": 3838040, "sha256": "645152c0924c9012775b64b92ae1deb16fcdc57f8d6c9ea32906738df3e1c6a6"}, {"file": "shanghai-f4ab2701acd331209082.pck", "bytes": 2348580, "sha256": "f4ab2701acd331209082f58c6b002446745dcf624de199b75286d6518c489779"}], "shizuoka": [{"file": "shizuoka-7cef5496bf9066c61c43.pck", "bytes": 3463120, "sha256": "7cef5496bf9066c61c4332a9b114a3285f6474477d1c933eb5dd6430e4bcaa38"}, {"file": "shizuoka-585359707aef28513c00.pck", "bytes": 3502252, "sha256": "585359707aef28513c00a8cf98f4037fbf9154ecc6c6b6b1a8e7fb5295719ef3"}, {"file": "shizuoka-5ee3f3f553b6d40574c5.pck", "bytes": 3728652, "sha256": "5ee3f3f553b6d40574c5c1a29f539cd353b2fa18606b67aca849bcce7b81ba04"}, {"file": "shizuoka-45af5362c262779f64a6.pck", "bytes": 3568684, "sha256": "45af5362c262779f64a6d6e1ca71c45b468c38a75cbd0061a16881d6bb95c546"}, {"file": "shizuoka-3d897d2744bd3dbcb2c9.pck", "bytes": 3651428, "sha256": "3d897d2744bd3dbcb2c9b9595330783d0b574b80c124fbf0cb9f57c080724209"}, {"file": "shizuoka-96d22e8876ad056a0144.pck", "bytes": 3810032, "sha256": "96d22e8876ad056a01447e3b160a0584d5d2b8a81ba7668461d02e8a4c66bbdd"}, {"file": "shizuoka-2484e82c3ae845eadd65.pck", "bytes": 3862624, "sha256": "2484e82c3ae845eadd656b49f8bfe4abc5dd417758ad3c044d5ff0d830dea80f"}, {"file": "shizuoka-db4e6175c04e6c91c79a.pck", "bytes": 3476508, "sha256": "db4e6175c04e6c91c79a3275706ddc75cbfd834d728981fe537fe57b35cba856"}], "village": [{"file": "village-0de5d1cd9870ef7b9f69.pck", "bytes": 2918112, "sha256": "0de5d1cd9870ef7b9f69b1b4f0ca51ad36a4646dc81912b1deac77e8c712d005"}], "village-activities": [{"file": "village-activities-1d85ee5a0d81af957636.pck", "bytes": 3001476, "sha256": "1d85ee5a0d81af95763635ad8d570bc34478a8b49427a336a2ea455b2802a648"}, {"file": "village-activities-ee4b824e212e90a1e3f7.pck", "bytes": 3592288, "sha256": "ee4b824e212e90a1e3f7983b01789307baba0f92952abf9b33fed56a04fa2536"}, {"file": "village-activities-a7cff378649e9ea7e478.pck", "bytes": 3251064, "sha256": "a7cff378649e9ea7e4780a5b30f7b2122bda02c9cef3b9ce263e2c24baa8dd42"}, {"file": "village-activities-0421b78790286e493428.pck", "bytes": 3023396, "sha256": "0421b78790286e4934281ec0f58334b10e39e1b44a75827b591479e3e0b4e5db"}, {"file": "village-activities-21e436173006fb0eff60.pck", "bytes": 3010356, "sha256": "21e436173006fb0eff60ed280831621af6eb07de259e47c3fc7a1db87454170a"}, {"file": "village-activities-1dbd11493147b30011de.pck", "bytes": 3104392, "sha256": "1dbd11493147b30011de40714c4fb6f4afbc8980596444462dd822be26def671"}, {"file": "village-activities-92f0c09d067b4e67e13a.pck", "bytes": 2046012, "sha256": "92f0c09d067b4e67e13ae2e668d98a402f4670b207885ba930dc2b90fd7b09c4"}, {"file": "village-activities-0e28cee7cbb47c56b7b2.pck", "bytes": 2312412, "sha256": "0e28cee7cbb47c56b7b2541153053eb4f623568e95b400a9e1cdbd33eba90f9b"}, {"file": "village-activities-98142976d1205aafd8e7.pck", "bytes": 2437204, "sha256": "98142976d1205aafd8e7afd70ace300ad073e824c5acd6b05eb340f0481632e0"}, {"file": "village-activities-77dca82bb5c2d8073a5d.pck", "bytes": 2443060, "sha256": "77dca82bb5c2d8073a5dca1f7fc5f12d766255cf029773a1e2f5fd738dde2909"}, {"file": "village-activities-35d28bc396f7617ec8c2.pck", "bytes": 3735040, "sha256": "35d28bc396f7617ec8c276aac21ea8a27a59b6175070e54f2d52fd9c8bc1f5d3"}, {"file": "village-activities-66441de2f18b186880b4.pck", "bytes": 2234064, "sha256": "66441de2f18b186880b4e10ca714b76cb6470be58244a0a7997fdb952d1b56cd"}, {"file": "village-activities-62c0709b8a8bc6061406.pck", "bytes": 3730572, "sha256": "62c0709b8a8bc6061406d66e604496403a5512aa6533984edf9179bacec5eb5d"}, {"file": "village-activities-aba7f99852025988f4ec.pck", "bytes": 3603728, "sha256": "aba7f99852025988f4ecb3133e1644acf70890700e330c3663521432c80a36f0"}, {"file": "village-activities-8cab4fadaade8f9bccfd.pck", "bytes": 2727188, "sha256": "8cab4fadaade8f9bccfd4f6faa1efb5d5ff762b24db65680710e199630c627b4"}, {"file": "village-activities-481ca208ca42380226db.pck", "bytes": 2662888, "sha256": "481ca208ca42380226db71a197d124ac65feeaa5f5e78590a5d5abfb96972619"}, {"file": "village-activities-668e2de3cf1094e464d0.pck", "bytes": 2798988, "sha256": "668e2de3cf1094e464d073e4ada01b5eb376415b240adb72404247d3005aa8f7"}, {"file": "village-activities-06e0a31fd1f8f0aa7d8e.pck", "bytes": 3698672, "sha256": "06e0a31fd1f8f0aa7d8e527269b2de71bc5470e9cea1c0d23e29b2edb0ced384"}, {"file": "village-activities-83c8bf12949a30f6fe89.pck", "bytes": 3987964, "sha256": "83c8bf12949a30f6fe8927bc74bb1bab7bd1ac6c34f1b98eb1f5120414e6b47e"}, {"file": "village-activities-d7c4b2f9f48ab209e00d.pck", "bytes": 2492832, "sha256": "d7c4b2f9f48ab209e00db0c7ffca7ad99e60add046735f96901fa4d8614b067a"}, {"file": "village-activities-24cfe2f4179e65a0a961.pck", "bytes": 3882052, "sha256": "24cfe2f4179e65a0a961c14437623f7229a6abbc2e250d41e4b60966edfa61aa"}, {"file": "village-activities-617692399b4ce2e3cda3.pck", "bytes": 2392748, "sha256": "617692399b4ce2e3cda38f1cba23e281fe31813d2b646c7b4aab63d92ca584ab"}, {"file": "village-activities-2a54a83e22c13ddd3b44.pck", "bytes": 2142584, "sha256": "2a54a83e22c13ddd3b442eefb3e952d86ed3c7898a8c36c158ff819bfd6f18c0"}], "village-entry": [{"file": "village-entry-db926e80fc167952adc8.pck", "bytes": 3841960, "sha256": "db926e80fc167952adc829d47f4abf17e7dac4cadb9e558153a757d3eeb3ebf9"}, {"file": "village-entry-6301079ecd60269b4477.pck", "bytes": 3549356, "sha256": "6301079ecd60269b447779d5d6b040256e3a1616b6ae56aac44141ac2fd427ec"}], "village-home": [{"file": "village-home-6dcce655ed9cadeeb9d9.pck", "bytes": 3339072, "sha256": "6dcce655ed9cadeeb9d984e120aa27ecd259395a0615a189c0ccd42bbc7ee75a"}, {"file": "village-home-42cd55dd63bb8a9473a1.pck", "bytes": 2312412, "sha256": "42cd55dd63bb8a9473a11161a8604ff4499e8c958c5fbb4be3c3c90ef5218b25"}, {"file": "village-home-897540d94555810e8126.pck", "bytes": 2437204, "sha256": "897540d94555810e81265928b94d1176b9f080404894b3a512b5ddf8387caa28"}, {"file": "village-home-2bceb1b92e941361ef9a.pck", "bytes": 2443060, "sha256": "2bceb1b92e941361ef9a83a39406aec50808ada8dff22c2ec091c764b75c971f"}, {"file": "village-home-b233e82231ebf1c32c04.pck", "bytes": 2329396, "sha256": "b233e82231ebf1c32c041358d7042599b2e1393209bea8dad4a34b7111a9c5e1"}, {"file": "village-home-82f8ff56016644414a13.pck", "bytes": 3535332, "sha256": "82f8ff56016644414a13fd89ce0e6e7f575b60dd4ee57e663fec89ed80e55c10"}, {"file": "village-home-bdf9283741a5b1e81aee.pck", "bytes": 644180, "sha256": "bdf9283741a5b1e81aeed460d9ce3a6b0ad8bd2dfab09a3c0d1d990d114c4b38"}], "village-panels": [{"file": "village-panels-52ab5106a82253418f27.pck", "bytes": 2519676, "sha256": "52ab5106a82253418f2750839a8a731211643943bb9527be3c5fea09750df304"}], "village-rooms": [{"file": "village-rooms-9a6816cc0d88f979fcf6.pck", "bytes": 3757976, "sha256": "9a6816cc0d88f979fcf66c0c6a66612a34dafccdb1e315193fe33223dfa44b43"}, {"file": "village-rooms-3ed39dce3769e6fb7b47.pck", "bytes": 3037772, "sha256": "3ed39dce3769e6fb7b475db9cca5cf08708e6c5122c571dec87ad2eff3a2fddf"}, {"file": "village-rooms-538ee77382b53b844599.pck", "bytes": 2801764, "sha256": "538ee77382b53b8445992d21db1007061e53253cd6cec9f41b398e4646af671f"}, {"file": "village-rooms-a09e72c57cde069fc545.pck", "bytes": 3565388, "sha256": "a09e72c57cde069fc545be7716ce3f6c6c7757b6a7d5fc879b680bb87984de9d"}, {"file": "village-rooms-d1db0589dc546850fc3a.pck", "bytes": 2789356, "sha256": "d1db0589dc546850fc3a9e0297b240d1a45ec9c6f84b3f272013adf7a90147d5"}, {"file": "village-rooms-bbe69c94de641c8f541c.pck", "bytes": 3218540, "sha256": "bbe69c94de641c8f541c020bd64679f70d554a826be44897029647933f803ed5"}, {"file": "village-rooms-c77352d3bd92b6297884.pck", "bytes": 3229492, "sha256": "c77352d3bd92b629788469ba1d7cacf0c97f7e597a29aa13ff7d9b89fb5ddf78"}, {"file": "village-rooms-910c1c47636063233965.pck", "bytes": 3546968, "sha256": "910c1c47636063233965a0bd36f17e355c73bf3249e6caa951476ea92ffcf5d7"}, {"file": "village-rooms-866b9bf88db8a7a07346.pck", "bytes": 2999212, "sha256": "866b9bf88db8a7a0734605048025c15ee6c26e3783de87b07dc5fadf98c97027"}, {"file": "village-rooms-cb8f4a73b05c2c2a199a.pck", "bytes": 2895732, "sha256": "cb8f4a73b05c2c2a199aef7cc3e2dfed414da64f4762a2dc31dfe75b2a13d9e1"}, {"file": "village-rooms-1d1bbddc42fee4ca688f.pck", "bytes": 3125528, "sha256": "1d1bbddc42fee4ca688fb1f487cb270655ebc86fcfc75911655fcc830551b1f2"}], "village-street": [{"file": "village-street-9887873a18141ba58b38.pck", "bytes": 3153220, "sha256": "9887873a18141ba58b38e37bfef5f3507f9324224370f18b42549f806bf9df8f"}, {"file": "village-street-157bca8318385df93e73.pck", "bytes": 1544044, "sha256": "157bca8318385df93e73f65100325a682611b2888df3ad8d61ee291173c4e56c"}, {"file": "village-street-0d38bd1e0897aa1e59f2.pck", "bytes": 3837000, "sha256": "0d38bd1e0897aa1e59f22d1c08ad3cbc794af372ac412777c2cfa419e00ae244"}, {"file": "village-street-ff8507e604df27ec97f9.pck", "bytes": 3791448, "sha256": "ff8507e604df27ec97f99b6fe890e9637b0dffaf1ea5373de60336c0c0a40995"}, {"file": "village-street-75656e29383aa4c31aa6.pck", "bytes": 2952176, "sha256": "75656e29383aa4c31aa670da2082fbbaf7cad4d6d3d1b605e0a8f41a109dcb55"}, {"file": "village-street-b9bf9af99ddaccbb25c2.pck", "bytes": 3147080, "sha256": "b9bf9af99ddaccbb25c22c9406071d4f8eb46975ccbc6385bba37e83219ca5a7"}, {"file": "village-street-d2ba9f1f6dbff4fdec40.pck", "bytes": 3997360, "sha256": "d2ba9f1f6dbff4fdec405f6393750ca21172fc4808870cb4c9e59ce6f2f520aa"}, {"file": "village-street-d2c794949dd95c9da8d6.pck", "bytes": 2976060, "sha256": "d2c794949dd95c9da8d66c1f475c6e8bb0f7aa8700ae4878ad6e48253be613c3"}, {"file": "village-street-095c72ae5eca17c5051c.pck", "bytes": 3815972, "sha256": "095c72ae5eca17c5051c717f447b8887a8fc6fd2f79f1385bb8baf489c2552ec"}, {"file": "village-street-719f22e98d067ec5c143.pck", "bytes": 2630368, "sha256": "719f22e98d067ec5c143b30b020e2d65272d8b7e2bdd4e66ddab34cb52457674"}, {"file": "village-street-7f5f94c1468d8d8b2093.pck", "bytes": 3209852, "sha256": "7f5f94c1468d8d8b20939bc691288dc6a0bf3ed9a4b37aee230c891f7e8ff31b"}, {"file": "village-street-159a42a31e0fddfbf2af.pck", "bytes": 3933436, "sha256": "159a42a31e0fddfbf2af511a4a14ea6cb3122074a3cbc19ca7a9360f4bd1a4d1"}, {"file": "village-street-96ed2c4e1c604034f828.pck", "bytes": 3938816, "sha256": "96ed2c4e1c604034f828029cc9956723558c92ae2b3486201bbd6483b9e068de"}, {"file": "village-street-f26a63a7f4e90381fb22.pck", "bytes": 3725768, "sha256": "f26a63a7f4e90381fb22ed19f19541315d3255af0de9e37eb70bf55af8b7e44a"}, {"file": "village-street-9b0cd321bbf2c50a86ea.pck", "bytes": 3412196, "sha256": "9b0cd321bbf2c50a86eaa1014d61f80f30622fc925d109a2f351cfb8b4124b6d"}, {"file": "village-street-5ecd69f8a87423a8f095.pck", "bytes": 3704436, "sha256": "5ecd69f8a87423a8f0953f58d85a2678bd0e215e6acc73e7173053ddb39b7137"}, {"file": "village-street-a9abbc2c6c309f074943.pck", "bytes": 2733876, "sha256": "a9abbc2c6c309f0749437f574ad47b0cf4fb6602109f800da4ae386c60f4e6e5"}], "world": [{"file": "world-fc6b79ee959bf601d2be.pck", "bytes": 1347736, "sha256": "fc6b79ee959bf601d2be9d3da63923f7f4c64785c4ff0e4d3ed97bf06138def3"}], "world-media": [{"file": "world-media-55f0b3ad947060e7e440.pck", "bytes": 3534972, "sha256": "55f0b3ad947060e7e44038b274c2b49c54edfe99fb3fc27a3079921431813c57"}, {"file": "world-media-de5865d97e3b3662e384.pck", "bytes": 3982128, "sha256": "de5865d97e3b3662e384d8213ce7a9f1381a57678bc076d448486d42a1c6c444"}, {"file": "world-media-6e8eabd342fe9f3fe163.pck", "bytes": 500628, "sha256": "6e8eabd342fe9f3fe163cd02e9c3bef4ee3185d04114d6bfae233a44b3a5812f"}], "world-shared": [{"file": "world-shared-1f815eceedb341e43049.pck", "bytes": 981560, "sha256": "1f815eceedb341e43049a671ab83e7742042e4ac70f9ad972c8759fe2ecfcf71"}]}}
+{
+  "schema": 1,
+  "mode": "remote",
+  "source": "d6a290e1320fbac26b164cb4e89d6df12c43ffe2+parking-r03-b39a59e2fd86+estate-entry-b3d070e7aef2+love-final-1371280a5379+final-review-5710acd05e64+archive-and-finale-f166e536c5dd+finale-bridge-ca581c058b46+chapter-directory-8b51ef7b3ee0+opening-book-edeb2306a53a+book-page-turn-e271440615f0+animated-home-book-039d3abb9924+startup-recovery-239dd17baef7+estate-directory-welcome-5330c5f89644+global-ui-67b4ed93ac09+book-opening-0cb4a6693ba5+book-navigation-9e0a3f5d4367+directory-opening-0227f5e688b3+book-half-turn-and-card-layout-c47e350a662e+estate-r16-84aac29c0d4f+village-c686fbede26b+shared-release-step1+love-d6-34ee17ab6580+release-1205+d6-c3a3ad33d013+estate-6b69dff02029+village-dd089af44b66+estate-hud-1206+estate-hud-review-fixes",
+  "baseUrl": "./content/",
+  "development": true,
+  "groups": {
+    "prologue": [],
+    "call": [
+      {
+        "file": "call-26d605544d7850c44a00.pck",
+        "bytes": 313948,
+        "sha256": "26d605544d7850c44a00286fa6c0c93d33c72c1588f5f3ff128f33fd3f5a32b9"
+      },
+      {
+        "file": "call-27aaadbdebe24d0af115.pck",
+        "bytes": 476112,
+        "sha256": "27aaadbdebe24d0af11570fefed714d679141ced0471c0a0079488aedabfe061"
+      },
+      {
+        "file": "call-afabb39471df148e4488.pck",
+        "bytes": 1064452,
+        "sha256": "afabb39471df148e4488b9ba84cf42a0707123c9a35813089c82e88ac26cf4c5"
+      },
+      {
+        "file": "call-6048501ab9d95ec69f5a.pck",
+        "bytes": 2772884,
+        "sha256": "6048501ab9d95ec69f5a1686f47f4f59d5b5964b84271e896e4048ec3ed65b63"
+      },
+      {
+        "file": "call-bab23d080866a897ec31.pck",
+        "bytes": 1176772,
+        "sha256": "bab23d080866a897ec316420741c4f8c25340abc261b438d7b724420260313ee"
+      },
+      {
+        "file": "call-cd6bb9ab0ebc07ccf58e.pck",
+        "bytes": 671852,
+        "sha256": "cd6bb9ab0ebc07ccf58ee46040187423b557fad2cabc72589cfabda74dc55bcc"
+      },
+      {
+        "file": "call-814464530c80043a1e51.pck",
+        "bytes": 141816,
+        "sha256": "814464530c80043a1e51e75a30ca572eef304f0db2757403668a546d8d4c55b9"
+      },
+      {
+        "file": "call-b4d83dda0bb62b663526.pck",
+        "bytes": 944736,
+        "sha256": "b4d83dda0bb62b663526fe7d493f0132ff3d652e2e6e879d1367aec990ed297c"
+      },
+      {
+        "file": "chengdu-58de6817d04359bfc91e.pck",
+        "bytes": 1221824,
+        "sha256": "58de6817d04359bfc91ee489d1171b97fc38f6618461c8a78916c47077226179"
+      },
+      {
+        "file": "call-bd69b36b95f66b45af04.pck",
+        "bytes": 151384,
+        "sha256": "bd69b36b95f66b45af0420c604500a0a86d5fc5c45861a073e5156cedd409901"
+      },
+      {
+        "file": "call-6d94fdcb2a6fab9559e5.pck",
+        "bytes": 485816,
+        "sha256": "6d94fdcb2a6fab9559e57ee6d01a4e863b319b7afca6d72560167987ed17b8b5"
+      }
+    ],
+    "chengdu": [
+      {
+        "file": "chengdu-c015b9441020d7776fec.pck",
+        "bytes": 2955712,
+        "sha256": "c015b9441020d7776fec2f884411176695157d2a5be76f1952bd7d3bb884aa8c"
+      },
+      {
+        "file": "chengdu-464f0c627f974f120541.pck",
+        "bytes": 1416512,
+        "sha256": "464f0c627f974f12054198d75489e0310b051378a476440c4dcc415dc4a7a290"
+      },
+      {
+        "file": "chengdu-58de6817d04359bfc91e.pck",
+        "bytes": 1221824,
+        "sha256": "58de6817d04359bfc91ee489d1171b97fc38f6618461c8a78916c47077226179"
+      },
+      {
+        "file": "chengdu-a00eafe2311e57da7a17.pck",
+        "bytes": 467236,
+        "sha256": "a00eafe2311e57da7a1724fa647147ab4f4b08f68a8a9167a3028c11410b28c0"
+      }
+    ],
+    "estate": [
+      {
+        "file": "estate-0310b61d7f792718d9ea.pck",
+        "bytes": 51996,
+        "sha256": "0310b61d7f792718d9ea4d0ad58c66dd3026b693f487dae21569838f20a81668"
+      }
+    ],
+    "finale": [
+      {
+        "file": "finale-301b103daedb98f6bc24.pck",
+        "bytes": 1786340,
+        "sha256": "301b103daedb98f6bc249f9fa4a5a2543536cb21204e832d3cf877d962a08c7b"
+      },
+      {
+        "file": "finale-31b7134ce797260726ec.pck",
+        "bytes": 1340372,
+        "sha256": "31b7134ce797260726ec5b67002d4eb0c5a172c18e3d6391f89189ccc114fa77"
+      },
+      {
+        "file": "finale-6ae365ebc05885bee7d7.pck",
+        "bytes": 1804020,
+        "sha256": "6ae365ebc05885bee7d7ef2428ca963b32ef64687d74c7dfcc6785c8bfee870f"
+      },
+      {
+        "file": "finale-0ba9d700d2871b2e8f7c.pck",
+        "bytes": 1850632,
+        "sha256": "0ba9d700d2871b2e8f7ce83804edd3f4f5cbeec175e8fa79e4650d8f09e15f6e"
+      },
+      {
+        "file": "finale-4a13bbb895099618f051.pck",
+        "bytes": 2156860,
+        "sha256": "4a13bbb895099618f051c77f55afc122154ff6bf88ebc549fbca583ccc670c41"
+      },
+      {
+        "file": "finale-04adccdd23708e8315e2.pck",
+        "bytes": 3350260,
+        "sha256": "04adccdd23708e8315e2a28ef03be178d90320c4d122a93620bdf4e2c3795473"
+      },
+      {
+        "file": "finale-f0ab9eb909b83ee4b123.pck",
+        "bytes": 6330896,
+        "sha256": "f0ab9eb909b83ee4b123b8468300753abe8bebe418102adb712f810f1f2e8625"
+      },
+      {
+        "file": "finale-919acbf6db4e1f614f65.pck",
+        "bytes": 699428,
+        "sha256": "919acbf6db4e1f614f656f39c2f24767c06bf71a42bc56eeb24e6db660d1b4b1"
+      },
+      {
+        "file": "finale-cc0ee7d9c5f49ff48f14.pck",
+        "bytes": 327836,
+        "sha256": "cc0ee7d9c5f49ff48f141f2e075d2833617959d3a77b1f2585e8bb6e35f04d80"
+      },
+      {
+        "file": "finale-84c334d58d1d99ca400b.pck",
+        "bytes": 3421492,
+        "sha256": "84c334d58d1d99ca400bad506d1aa41082074bd1c1a51ab7d862859beb79fa7e"
+      },
+      {
+        "file": "finale-85345de67a2ece0aa597.pck",
+        "bytes": 2954008,
+        "sha256": "85345de67a2ece0aa5972d0dab62ac9673b48c9ee5c503fe8e68815adbcd9dc5"
+      },
+      {
+        "file": "finale-a409a6cad14a7b7dc3c7.pck",
+        "bytes": 2009016,
+        "sha256": "a409a6cad14a7b7dc3c76ee18482a5a4ed1c277a30c1f5329debf7db45da5b70"
+      },
+      {
+        "file": "finale-2d0a015e7e05167390e9.pck",
+        "bytes": 3715524,
+        "sha256": "2d0a015e7e05167390e96380b339bdde699ee4b6f1c3e3a976f16f21629dbc4b"
+      }
+    ],
+    "hainan": [
+      {
+        "file": "hainan-3916ace6ba5626d2efae.pck",
+        "bytes": 1895228,
+        "sha256": "3916ace6ba5626d2efae0ab3d77a0906e09ee2087ff0b4396991cba11d8bfe81"
+      },
+      {
+        "file": "hainan-4ace08829d8c5ec77f4b.pck",
+        "bytes": 2668160,
+        "sha256": "4ace08829d8c5ec77f4bac87e8664018ea140bf7bf9953ed6c265f634f1dba4b"
+      },
+      {
+        "file": "hainan-7d846df4912722a0ce98.pck",
+        "bytes": 968880,
+        "sha256": "7d846df4912722a0ce98d8ae2462cfef46880f98370b41d707879e1994a29137"
+      },
+      {
+        "file": "hainan-a0b093781b1dd77109e8.pck",
+        "bytes": 397784,
+        "sha256": "a0b093781b1dd77109e89ff7e4fae897b54c7089ba3c68b309b27f7c8a615846"
+      },
+      {
+        "file": "hainan-e25508d0d100867e7186.pck",
+        "bytes": 260288,
+        "sha256": "e25508d0d100867e7186df624340382a8611a8940ba73e931a766af27a34561e"
+      },
+      {
+        "file": "hainan-6ec77e4879fd55e15d4a.pck",
+        "bytes": 730660,
+        "sha256": "6ec77e4879fd55e15d4a9f56a4fcfa0cf99bad64b839eeafbbefe4bbe8500f3f"
+      }
+    ],
+    "hongkong": [
+      {
+        "file": "hongkong-37578bfad8554f68792a.pck",
+        "bytes": 3852040,
+        "sha256": "37578bfad8554f68792a14d8d342fb01471b44a8a1290f499eca386828e4afef"
+      },
+      {
+        "file": "hongkong-284844fcfefa0831bcf5.pck",
+        "bytes": 394552,
+        "sha256": "284844fcfefa0831bcf53f7bb5a95ae9dcc6f2b39e5cdbd2997ef7faa0fca4db"
+      },
+      {
+        "file": "hongkong-f0443061b3ea421fe5fd.pck",
+        "bytes": 855020,
+        "sha256": "f0443061b3ea421fe5fd26988e981e664c8f366f5649fc494e7c5f38a19f3ffe"
+      },
+      {
+        "file": "hongkong-d67db09cd5fada8bb475.pck",
+        "bytes": 2246772,
+        "sha256": "d67db09cd5fada8bb4758361a0c9baa28f2e4d45d7f27b2d984218b4917f50f1"
+      },
+      {
+        "file": "hongkong-86b15fe712f94a01421b.pck",
+        "bytes": 1946708,
+        "sha256": "86b15fe712f94a01421bbdbbb3e1d0aabebdade69829b06a1c6b3f6cdde1a892"
+      },
+      {
+        "file": "hongkong-6b144bdd401099288c5d.pck",
+        "bytes": 395936,
+        "sha256": "6b144bdd401099288c5dc5e3f5e0a60a78ebe5084cd07f5f14c9a58fbafbeb75"
+      },
+      {
+        "file": "hongkong-a0660de1902305cecfb2.pck",
+        "bytes": 465284,
+        "sha256": "a0660de1902305cecfb2d45b137541b92f4974cc8ec88c62940942a91c457024"
+      },
+      {
+        "file": "hongkong-dd75aee3cf177d01752c.pck",
+        "bytes": 3347952,
+        "sha256": "dd75aee3cf177d01752c17dfb090c114e205b6af494cb765ec9868b8f65c3b1f"
+      },
+      {
+        "file": "hongkong-cf7fdd72b3f75ee71106.pck",
+        "bytes": 1081080,
+        "sha256": "cf7fdd72b3f75ee71106b2f06e2865f0a1eaed1f33fe721018d0d1837d635b2f"
+      },
+      {
+        "file": "hongkong-adc3ce4999713e8f1c2f.pck",
+        "bytes": 853096,
+        "sha256": "adc3ce4999713e8f1c2f8b87c662822c764d7563ef3481b3e78050f4949f9ff7"
+      },
+      {
+        "file": "hongkong-b7787ed08d8955337b02.pck",
+        "bytes": 430560,
+        "sha256": "b7787ed08d8955337b024baafa2bd23a4fc99de8a069b5d75a32244fd48b1d58"
+      },
+      {
+        "file": "hongkong-da9a5b1398013a9c020d.pck",
+        "bytes": 667516,
+        "sha256": "da9a5b1398013a9c020d8e3fb027cc67a17e72ec41a84835be9b901a31e30f89"
+      },
+      {
+        "file": "hongkong-2f0b2683ebf3e8193a25.pck",
+        "bytes": 664652,
+        "sha256": "2f0b2683ebf3e8193a2584ae5b2c4c6a65ba5ff1820eefed42d38d3b0cdd4ce4"
+      },
+      {
+        "file": "hongkong-2172557d93600b2493ae.pck",
+        "bytes": 1864756,
+        "sha256": "2172557d93600b2493ae6d44afd4846206c668488572875b5c768596b7fb98a7"
+      },
+      {
+        "file": "hongkong-05818bc1bc9a10443ed8.pck",
+        "bytes": 3065756,
+        "sha256": "05818bc1bc9a10443ed8462e7b003a131d8eedf50be61bef6067d03527469f24"
+      },
+      {
+        "file": "hongkong-d43b06103a83459ef20f.pck",
+        "bytes": 2844240,
+        "sha256": "d43b06103a83459ef20fee3ef63fa22c4e55dc58d6664bfa448a261b7812bb54"
+      }
+    ],
+    "shanghai": [
+      {
+        "file": "shanghai-78d74048c01fee200528.pck",
+        "bytes": 1059116,
+        "sha256": "78d74048c01fee2005286a64d1401fa409edfb3a25addc29e2e8765182ffb272"
+      },
+      {
+        "file": "shanghai-8e343217991c6d401433.pck",
+        "bytes": 364904,
+        "sha256": "8e343217991c6d40143320f20ea452ffa9cbdd37a75b630dfbea86976b013f7b"
+      },
+      {
+        "file": "shanghai-7389e7767c4b8bc1a1e6.pck",
+        "bytes": 641476,
+        "sha256": "7389e7767c4b8bc1a1e697adb6d94ffe1ece96b94e485998bf7a460a58a17e20"
+      },
+      {
+        "file": "shanghai-b98636bfe70aab3ce1fc.pck",
+        "bytes": 559704,
+        "sha256": "b98636bfe70aab3ce1fc13f4dc85f5cfeb3b8eeea0e7a17d27aebaf354e2781b"
+      },
+      {
+        "file": "shanghai-8b3d91e75bebd7a04beb.pck",
+        "bytes": 1443952,
+        "sha256": "8b3d91e75bebd7a04bebae37f49e2dcb1c10073ffc69c875747b4135aa344956"
+      },
+      {
+        "file": "shanghai-f2d825724a50f77da2ce.pck",
+        "bytes": 942980,
+        "sha256": "f2d825724a50f77da2ce30cdfca05b4c314b99c081029280d356f387abef3b44"
+      },
+      {
+        "file": "shanghai-e75e2a0b3a06a4d1338c.pck",
+        "bytes": 2085604,
+        "sha256": "e75e2a0b3a06a4d1338c2a5facb362d49e0fb6b41ecae4431af8c8d7d71db4e0"
+      }
+    ],
+    "shizuoka": [
+      {
+        "file": "shizuoka-b27866595015027c4cbc.pck",
+        "bytes": 3260160,
+        "sha256": "b27866595015027c4cbce18e486e3791714e457b4ef6eddb7d062e2183ce8b73"
+      },
+      {
+        "file": "shizuoka-bf4f222587611919a659.pck",
+        "bytes": 389100,
+        "sha256": "bf4f222587611919a659a437f73afe1172d0fedd56e37a0de2cc6d680243a1bc"
+      },
+      {
+        "file": "shizuoka-9d6453070db6c32d0ec0.pck",
+        "bytes": 488700,
+        "sha256": "9d6453070db6c32d0ec048a1afa711b31c4ae26ec2c2cb2b7ba2308d09a70ddd"
+      },
+      {
+        "file": "shizuoka-0a9d501102e4973e7e9e.pck",
+        "bytes": 2238704,
+        "sha256": "0a9d501102e4973e7e9ee2d54f93d19c7c7d694aadef76cfdfc0b8a901b5e223"
+      },
+      {
+        "file": "shizuoka-421f295202bb22b7394d.pck",
+        "bytes": 1679492,
+        "sha256": "421f295202bb22b7394d2129606792f83de06b08563d577fb4ad77be351a3521"
+      },
+      {
+        "file": "shizuoka-01bdef112e99c0243862.pck",
+        "bytes": 2082220,
+        "sha256": "01bdef112e99c0243862eb65d8dd27ab23251db06d542f2aee032a4d4abb2f25"
+      },
+      {
+        "file": "shizuoka-f8676ad7d5807e2e87e8.pck",
+        "bytes": 1560676,
+        "sha256": "f8676ad7d5807e2e87e82f0482a3abc351e9416b3293423ad4bcfe024a4765b9"
+      },
+      {
+        "file": "shizuoka-bead9bee1a797fd09cdd.pck",
+        "bytes": 1616596,
+        "sha256": "bead9bee1a797fd09cdd2faa92d4626c51421a776f08696766f95856f103f7ce"
+      },
+      {
+        "file": "shizuoka-e30a0f290c8b659d0606.pck",
+        "bytes": 333428,
+        "sha256": "e30a0f290c8b659d0606aa824ab67262f523cac0c1ec3feef06896caf4fc133a"
+      },
+      {
+        "file": "shizuoka-454adce4d338be021462.pck",
+        "bytes": 623076,
+        "sha256": "454adce4d338be021462e10b1ec49cf3590a3416716a16cce0347db3af6c6e32"
+      },
+      {
+        "file": "shizuoka-1401a08ef83c6a405443.pck",
+        "bytes": 818548,
+        "sha256": "1401a08ef83c6a40544385eef8f99f79207f932018c834481537c8ba93e04df6"
+      },
+      {
+        "file": "shizuoka-410bb6eba8a24c8b427a.pck",
+        "bytes": 3687840,
+        "sha256": "410bb6eba8a24c8b427a94cf1d2ea6675795a87dde3298d4c88f694c12f34866"
+      },
+      {
+        "file": "shizuoka-31ecd610cd96a117871d.pck",
+        "bytes": 3483580,
+        "sha256": "31ecd610cd96a117871d03bbcec26a1a20c079b70c62af5cba4cd7f3a266d850"
+      }
+    ],
+    "village": [
+      {
+        "file": "village-53a4024393a213855863.pck",
+        "bytes": 3666980,
+        "sha256": "53a4024393a213855863e88c2c82e780482858a6a195717b771119282b257445"
+      }
+    ],
+    "village-activities": [
+      {
+        "file": "village-activities-1d85ee5a0d81af957636.pck",
+        "bytes": 3001476,
+        "sha256": "1d85ee5a0d81af95763635ad8d570bc34478a8b49427a336a2ea455b2802a648"
+      },
+      {
+        "file": "village-activities-ee4b824e212e90a1e3f7.pck",
+        "bytes": 3592288,
+        "sha256": "ee4b824e212e90a1e3f7983b01789307baba0f92952abf9b33fed56a04fa2536"
+      },
+      {
+        "file": "village-activities-a7cff378649e9ea7e478.pck",
+        "bytes": 3251064,
+        "sha256": "a7cff378649e9ea7e4780a5b30f7b2122bda02c9cef3b9ce263e2c24baa8dd42"
+      },
+      {
+        "file": "village-activities-0421b78790286e493428.pck",
+        "bytes": 3023396,
+        "sha256": "0421b78790286e4934281ec0f58334b10e39e1b44a75827b591479e3e0b4e5db"
+      },
+      {
+        "file": "village-activities-21e436173006fb0eff60.pck",
+        "bytes": 3010356,
+        "sha256": "21e436173006fb0eff60ed280831621af6eb07de259e47c3fc7a1db87454170a"
+      },
+      {
+        "file": "village-activities-1dbd11493147b30011de.pck",
+        "bytes": 3104392,
+        "sha256": "1dbd11493147b30011de40714c4fb6f4afbc8980596444462dd822be26def671"
+      },
+      {
+        "file": "village-activities-92f0c09d067b4e67e13a.pck",
+        "bytes": 2046012,
+        "sha256": "92f0c09d067b4e67e13ae2e668d98a402f4670b207885ba930dc2b90fd7b09c4"
+      },
+      {
+        "file": "village-activities-0e28cee7cbb47c56b7b2.pck",
+        "bytes": 2312412,
+        "sha256": "0e28cee7cbb47c56b7b2541153053eb4f623568e95b400a9e1cdbd33eba90f9b"
+      },
+      {
+        "file": "village-activities-98142976d1205aafd8e7.pck",
+        "bytes": 2437204,
+        "sha256": "98142976d1205aafd8e7afd70ace300ad073e824c5acd6b05eb340f0481632e0"
+      },
+      {
+        "file": "village-activities-77dca82bb5c2d8073a5d.pck",
+        "bytes": 2443060,
+        "sha256": "77dca82bb5c2d8073a5dca1f7fc5f12d766255cf029773a1e2f5fd738dde2909"
+      },
+      {
+        "file": "village-activities-35d28bc396f7617ec8c2.pck",
+        "bytes": 3735040,
+        "sha256": "35d28bc396f7617ec8c276aac21ea8a27a59b6175070e54f2d52fd9c8bc1f5d3"
+      },
+      {
+        "file": "village-activities-66441de2f18b186880b4.pck",
+        "bytes": 2234064,
+        "sha256": "66441de2f18b186880b4e10ca714b76cb6470be58244a0a7997fdb952d1b56cd"
+      },
+      {
+        "file": "village-activities-62c0709b8a8bc6061406.pck",
+        "bytes": 3730572,
+        "sha256": "62c0709b8a8bc6061406d66e604496403a5512aa6533984edf9179bacec5eb5d"
+      },
+      {
+        "file": "village-activities-aba7f99852025988f4ec.pck",
+        "bytes": 3603728,
+        "sha256": "aba7f99852025988f4ecb3133e1644acf70890700e330c3663521432c80a36f0"
+      },
+      {
+        "file": "village-activities-8cab4fadaade8f9bccfd.pck",
+        "bytes": 2727188,
+        "sha256": "8cab4fadaade8f9bccfd4f6faa1efb5d5ff762b24db65680710e199630c627b4"
+      },
+      {
+        "file": "village-activities-481ca208ca42380226db.pck",
+        "bytes": 2662888,
+        "sha256": "481ca208ca42380226db71a197d124ac65feeaa5f5e78590a5d5abfb96972619"
+      },
+      {
+        "file": "village-activities-668e2de3cf1094e464d0.pck",
+        "bytes": 2798988,
+        "sha256": "668e2de3cf1094e464d073e4ada01b5eb376415b240adb72404247d3005aa8f7"
+      },
+      {
+        "file": "village-activities-06e0a31fd1f8f0aa7d8e.pck",
+        "bytes": 3698672,
+        "sha256": "06e0a31fd1f8f0aa7d8e527269b2de71bc5470e9cea1c0d23e29b2edb0ced384"
+      },
+      {
+        "file": "village-activities-83c8bf12949a30f6fe89.pck",
+        "bytes": 3987964,
+        "sha256": "83c8bf12949a30f6fe8927bc74bb1bab7bd1ac6c34f1b98eb1f5120414e6b47e"
+      },
+      {
+        "file": "village-activities-d7c4b2f9f48ab209e00d.pck",
+        "bytes": 2492832,
+        "sha256": "d7c4b2f9f48ab209e00db0c7ffca7ad99e60add046735f96901fa4d8614b067a"
+      },
+      {
+        "file": "village-activities-24cfe2f4179e65a0a961.pck",
+        "bytes": 3882052,
+        "sha256": "24cfe2f4179e65a0a961c14437623f7229a6abbc2e250d41e4b60966edfa61aa"
+      },
+      {
+        "file": "village-activities-617692399b4ce2e3cda3.pck",
+        "bytes": 2392748,
+        "sha256": "617692399b4ce2e3cda38f1cba23e281fe31813d2b646c7b4aab63d92ca584ab"
+      },
+      {
+        "file": "village-activities-2a54a83e22c13ddd3b44.pck",
+        "bytes": 2142584,
+        "sha256": "2a54a83e22c13ddd3b442eefb3e952d86ed3c7898a8c36c158ff819bfd6f18c0"
+      }
+    ],
+    "village-entry": [
+      {
+        "file": "village-entry-db926e80fc167952adc8.pck",
+        "bytes": 3841960,
+        "sha256": "db926e80fc167952adc829d47f4abf17e7dac4cadb9e558153a757d3eeb3ebf9"
+      },
+      {
+        "file": "village-entry-6301079ecd60269b4477.pck",
+        "bytes": 3549356,
+        "sha256": "6301079ecd60269b447779d5d6b040256e3a1616b6ae56aac44141ac2fd427ec"
+      }
+    ],
+    "village-home": [
+      {
+        "file": "village-home-6dcce655ed9cadeeb9d9.pck",
+        "bytes": 3339072,
+        "sha256": "6dcce655ed9cadeeb9d984e120aa27ecd259395a0615a189c0ccd42bbc7ee75a"
+      },
+      {
+        "file": "village-home-42cd55dd63bb8a9473a1.pck",
+        "bytes": 2312412,
+        "sha256": "42cd55dd63bb8a9473a11161a8604ff4499e8c958c5fbb4be3c3c90ef5218b25"
+      },
+      {
+        "file": "village-home-897540d94555810e8126.pck",
+        "bytes": 2437204,
+        "sha256": "897540d94555810e81265928b94d1176b9f080404894b3a512b5ddf8387caa28"
+      },
+      {
+        "file": "village-home-2bceb1b92e941361ef9a.pck",
+        "bytes": 2443060,
+        "sha256": "2bceb1b92e941361ef9a83a39406aec50808ada8dff22c2ec091c764b75c971f"
+      },
+      {
+        "file": "village-home-b233e82231ebf1c32c04.pck",
+        "bytes": 2329396,
+        "sha256": "b233e82231ebf1c32c041358d7042599b2e1393209bea8dad4a34b7111a9c5e1"
+      },
+      {
+        "file": "village-home-82f8ff56016644414a13.pck",
+        "bytes": 3535332,
+        "sha256": "82f8ff56016644414a13fd89ce0e6e7f575b60dd4ee57e663fec89ed80e55c10"
+      },
+      {
+        "file": "village-home-bdf9283741a5b1e81aee.pck",
+        "bytes": 644180,
+        "sha256": "bdf9283741a5b1e81aeed460d9ce3a6b0ad8bd2dfab09a3c0d1d990d114c4b38"
+      }
+    ],
+    "village-panels": [
+      {
+        "file": "village-panels-52ab5106a82253418f27.pck",
+        "bytes": 2519676,
+        "sha256": "52ab5106a82253418f2750839a8a731211643943bb9527be3c5fea09750df304"
+      }
+    ],
+    "village-rooms": [
+      {
+        "file": "village-rooms-9a6816cc0d88f979fcf6.pck",
+        "bytes": 3757976,
+        "sha256": "9a6816cc0d88f979fcf66c0c6a66612a34dafccdb1e315193fe33223dfa44b43"
+      },
+      {
+        "file": "village-rooms-3ed39dce3769e6fb7b47.pck",
+        "bytes": 3037772,
+        "sha256": "3ed39dce3769e6fb7b475db9cca5cf08708e6c5122c571dec87ad2eff3a2fddf"
+      },
+      {
+        "file": "village-rooms-538ee77382b53b844599.pck",
+        "bytes": 2801764,
+        "sha256": "538ee77382b53b8445992d21db1007061e53253cd6cec9f41b398e4646af671f"
+      },
+      {
+        "file": "village-rooms-a09e72c57cde069fc545.pck",
+        "bytes": 3565388,
+        "sha256": "a09e72c57cde069fc545be7716ce3f6c6c7757b6a7d5fc879b680bb87984de9d"
+      },
+      {
+        "file": "village-rooms-d1db0589dc546850fc3a.pck",
+        "bytes": 2789356,
+        "sha256": "d1db0589dc546850fc3a9e0297b240d1a45ec9c6f84b3f272013adf7a90147d5"
+      },
+      {
+        "file": "village-rooms-bbe69c94de641c8f541c.pck",
+        "bytes": 3218540,
+        "sha256": "bbe69c94de641c8f541c020bd64679f70d554a826be44897029647933f803ed5"
+      },
+      {
+        "file": "village-rooms-c77352d3bd92b6297884.pck",
+        "bytes": 3229492,
+        "sha256": "c77352d3bd92b629788469ba1d7cacf0c97f7e597a29aa13ff7d9b89fb5ddf78"
+      },
+      {
+        "file": "village-rooms-910c1c47636063233965.pck",
+        "bytes": 3546968,
+        "sha256": "910c1c47636063233965a0bd36f17e355c73bf3249e6caa951476ea92ffcf5d7"
+      },
+      {
+        "file": "village-rooms-866b9bf88db8a7a07346.pck",
+        "bytes": 2999212,
+        "sha256": "866b9bf88db8a7a0734605048025c15ee6c26e3783de87b07dc5fadf98c97027"
+      },
+      {
+        "file": "village-rooms-cb8f4a73b05c2c2a199a.pck",
+        "bytes": 2895732,
+        "sha256": "cb8f4a73b05c2c2a199aef7cc3e2dfed414da64f4762a2dc31dfe75b2a13d9e1"
+      },
+      {
+        "file": "village-rooms-1d1bbddc42fee4ca688f.pck",
+        "bytes": 3125528,
+        "sha256": "1d1bbddc42fee4ca688fb1f487cb270655ebc86fcfc75911655fcc830551b1f2"
+      }
+    ],
+    "village-street": [
+      {
+        "file": "village-street-9887873a18141ba58b38.pck",
+        "bytes": 3153220,
+        "sha256": "9887873a18141ba58b38e37bfef5f3507f9324224370f18b42549f806bf9df8f"
+      },
+      {
+        "file": "village-street-157bca8318385df93e73.pck",
+        "bytes": 1544044,
+        "sha256": "157bca8318385df93e73f65100325a682611b2888df3ad8d61ee291173c4e56c"
+      },
+      {
+        "file": "village-street-0d38bd1e0897aa1e59f2.pck",
+        "bytes": 3837000,
+        "sha256": "0d38bd1e0897aa1e59f22d1c08ad3cbc794af372ac412777c2cfa419e00ae244"
+      },
+      {
+        "file": "village-street-ff8507e604df27ec97f9.pck",
+        "bytes": 3791448,
+        "sha256": "ff8507e604df27ec97f99b6fe890e9637b0dffaf1ea5373de60336c0c0a40995"
+      },
+      {
+        "file": "village-street-75656e29383aa4c31aa6.pck",
+        "bytes": 2952176,
+        "sha256": "75656e29383aa4c31aa670da2082fbbaf7cad4d6d3d1b605e0a8f41a109dcb55"
+      },
+      {
+        "file": "village-street-b9bf9af99ddaccbb25c2.pck",
+        "bytes": 3147080,
+        "sha256": "b9bf9af99ddaccbb25c22c9406071d4f8eb46975ccbc6385bba37e83219ca5a7"
+      },
+      {
+        "file": "village-street-d2ba9f1f6dbff4fdec40.pck",
+        "bytes": 3997360,
+        "sha256": "d2ba9f1f6dbff4fdec405f6393750ca21172fc4808870cb4c9e59ce6f2f520aa"
+      },
+      {
+        "file": "village-street-d2c794949dd95c9da8d6.pck",
+        "bytes": 2976060,
+        "sha256": "d2c794949dd95c9da8d66c1f475c6e8bb0f7aa8700ae4878ad6e48253be613c3"
+      },
+      {
+        "file": "village-street-095c72ae5eca17c5051c.pck",
+        "bytes": 3815972,
+        "sha256": "095c72ae5eca17c5051c717f447b8887a8fc6fd2f79f1385bb8baf489c2552ec"
+      },
+      {
+        "file": "village-street-719f22e98d067ec5c143.pck",
+        "bytes": 2630368,
+        "sha256": "719f22e98d067ec5c143b30b020e2d65272d8b7e2bdd4e66ddab34cb52457674"
+      },
+      {
+        "file": "village-street-7f5f94c1468d8d8b2093.pck",
+        "bytes": 3209852,
+        "sha256": "7f5f94c1468d8d8b20939bc691288dc6a0bf3ed9a4b37aee230c891f7e8ff31b"
+      },
+      {
+        "file": "village-street-159a42a31e0fddfbf2af.pck",
+        "bytes": 3933436,
+        "sha256": "159a42a31e0fddfbf2af511a4a14ea6cb3122074a3cbc19ca7a9360f4bd1a4d1"
+      },
+      {
+        "file": "village-street-96ed2c4e1c604034f828.pck",
+        "bytes": 3938816,
+        "sha256": "96ed2c4e1c604034f828029cc9956723558c92ae2b3486201bbd6483b9e068de"
+      },
+      {
+        "file": "village-street-f26a63a7f4e90381fb22.pck",
+        "bytes": 3725768,
+        "sha256": "f26a63a7f4e90381fb22ed19f19541315d3255af0de9e37eb70bf55af8b7e44a"
+      },
+      {
+        "file": "village-street-9b0cd321bbf2c50a86ea.pck",
+        "bytes": 3412196,
+        "sha256": "9b0cd321bbf2c50a86eaa1014d61f80f30622fc925d109a2f351cfb8b4124b6d"
+      },
+      {
+        "file": "village-street-5ecd69f8a87423a8f095.pck",
+        "bytes": 3704436,
+        "sha256": "5ecd69f8a87423a8f0953f58d85a2678bd0e215e6acc73e7173053ddb39b7137"
+      },
+      {
+        "file": "village-street-a9abbc2c6c309f074943.pck",
+        "bytes": 2733876,
+        "sha256": "a9abbc2c6c309f0749437f574ad47b0cf4fb6602109f800da4ae386c60f4e6e5"
+      }
+    ],
+    "world": [
+      {
+        "file": "world-d9f3f9ffd8af4e73417a.pck",
+        "bytes": 2973428,
+        "sha256": "d9f3f9ffd8af4e73417a1ee169bf1a349d1163f3a14b584b360b5ae312d3586a"
+      }
+    ],
+    "world-media": [
+      {
+        "file": "world-media-e23c62609f02ce7ad199.pck",
+        "bytes": 3529584,
+        "sha256": "e23c62609f02ce7ad1997cabddc3a6ca5600a95d664c97f109c67ebf94b79900"
+      },
+      {
+        "file": "world-media-8b5bbaf788277b76d9cd.pck",
+        "bytes": 2254760,
+        "sha256": "8b5bbaf788277b76d9cdd27258d265f989b38aa7a526934c5673278f8ea3980c"
+      },
+      {
+        "file": "world-media-9d1865b4910daa8ddf85.pck",
+        "bytes": 3694216,
+        "sha256": "9d1865b4910daa8ddf850fd2d27df6fb56183a487087ec3ebac97af88ef47b02"
+      },
+      {
+        "file": "world-media-cab42bfce00973be8487.pck",
+        "bytes": 3210192,
+        "sha256": "cab42bfce00973be8487acf41432be47999d02b8a0988a4188f2ad5237d7f6e6"
+      },
+      {
+        "file": "world-media-ea22db15a5a82e33bef3.pck",
+        "bytes": 3850052,
+        "sha256": "ea22db15a5a82e33bef3cd1c144e364c84680147b4caae067b17a8ead3c199b9"
+      },
+      {
+        "file": "world-media-e8505362420e068413fa.pck",
+        "bytes": 2963212,
+        "sha256": "e8505362420e068413fa72b600a3cf250c83f1dfa05d8cd0a9ee2b56eccc627b"
+      },
+      {
+        "file": "world-media-e582c8f4080a456baeea.pck",
+        "bytes": 3164688,
+        "sha256": "e582c8f4080a456baeea09e269999ed7b77c618ce837953034da463bce4a879a"
+      },
+      {
+        "file": "world-media-68bf75bbf2f2f8b50547.pck",
+        "bytes": 3774728,
+        "sha256": "68bf75bbf2f2f8b50547f246058fed6c468b7993849811e0940457117101a541"
+      },
+      {
+        "file": "world-media-a8daf43b419f51aa792a.pck",
+        "bytes": 3611012,
+        "sha256": "a8daf43b419f51aa792abbb20e92100e10e9d1641cad0646d6486b2aba23c20f"
+      },
+      {
+        "file": "world-media-9ae053fb61e36f4d57ba.pck",
+        "bytes": 3962824,
+        "sha256": "9ae053fb61e36f4d57baee98a8565c85be4c0951ed63361493134042417f8848"
+      },
+      {
+        "file": "world-media-86cbddada0bbdbe51008.pck",
+        "bytes": 2704288,
+        "sha256": "86cbddada0bbdbe51008a46b9fe7c3f2bf110f25089e941d4709a173778bd40a"
+      },
+      {
+        "file": "world-media-5000a84002bbcde33823.pck",
+        "bytes": 2511260,
+        "sha256": "5000a84002bbcde33823561f8d37193bf21179e71d170345a413c9d6351f6e7e"
+      },
+      {
+        "file": "world-media-b9f9a64c32a3d20d35c8.pck",
+        "bytes": 3050212,
+        "sha256": "b9f9a64c32a3d20d35c84a53f437a594fcee0dd455fff8c713666fd497e302fc"
+      },
+      {
+        "file": "world-media-8107f91363a23e68101c.pck",
+        "bytes": 1832996,
+        "sha256": "8107f91363a23e68101c85ca08f06719516360171fc5e7874b50be62ad239ab0"
+      },
+      {
+        "file": "world-media-512bd7f93e4753cfd2b3.pck",
+        "bytes": 3974380,
+        "sha256": "512bd7f93e4753cfd2b328d9065f0bc18a04f04e06756c8cd1aa018a0994c984"
+      },
+      {
+        "file": "world-media-ab531bfe6b4322c09ebe.pck",
+        "bytes": 3624780,
+        "sha256": "ab531bfe6b4322c09ebe027c0bf554ee963adc81382b25ef03ddc3d58506ec48"
+      },
+      {
+        "file": "world-media-a2adaeb91d6a3d17c00a.pck",
+        "bytes": 3820524,
+        "sha256": "a2adaeb91d6a3d17c00aafe9d2d66c40290c450019ad7558b7a48601c5bb2845"
+      },
+      {
+        "file": "world-media-470010f903870e728f86.pck",
+        "bytes": 3175528,
+        "sha256": "470010f903870e728f86f572bb5328d231a0c2d9775c13a467cbe8eda5c19e39"
+      },
+      {
+        "file": "world-media-68a47ea0e782bfd981e3.pck",
+        "bytes": 1289068,
+        "sha256": "68a47ea0e782bfd981e3a11cd6b766dcd90f2a4c53f23681a4f48075b95a29ef"
+      },
+      {
+        "file": "world-media-0e4bc72af2f9df35daec.pck",
+        "bytes": 3820292,
+        "sha256": "0e4bc72af2f9df35daecbd6ce33480c6cf24198a3e60df1382a513e6ecb5d41b"
+      },
+      {
+        "file": "world-media-2e9655abf03610ac294f.pck",
+        "bytes": 664848,
+        "sha256": "2e9655abf03610ac294fefa93767112089ad091b6463d04b4c3e20a5ec4557c7"
+      },
+      {
+        "file": "world-media-6a940f9ec15a40763ec2.pck",
+        "bytes": 3496876,
+        "sha256": "6a940f9ec15a40763ec2060894d143242b5402c212ef453797a1d2ac1f9cf9a3"
+      },
+      {
+        "file": "world-media-0ab933337a73e513ba21.pck",
+        "bytes": 3790812,
+        "sha256": "0ab933337a73e513ba219ffaff09821731d66645cc490068e6b999475e89185f"
+      },
+      {
+        "file": "world-media-82b4a7f0b973e64a3163.pck",
+        "bytes": 3474556,
+        "sha256": "82b4a7f0b973e64a3163a592c174df14ce5685a464b9ca7ac39da9e176a1ca93"
+      },
+      {
+        "file": "world-media-687f5ef8b02a29664e1e.pck",
+        "bytes": 1707964,
+        "sha256": "687f5ef8b02a29664e1e26dc631cac440e52b92a480366dc37f66024343e633b"
+      },
+      {
+        "file": "world-media-6d299e42edb4c488f23e.pck",
+        "bytes": 2821148,
+        "sha256": "6d299e42edb4c488f23e79e5a8da47edd92ecbda754419e99da0468867178374"
+      },
+      {
+        "file": "world-media-c53b131ae0e8923b885e.pck",
+        "bytes": 3737824,
+        "sha256": "c53b131ae0e8923b885e3a10941b6b1da6b4db20c3d77fd29d565a3fdc108cb9"
+      },
+      {
+        "file": "world-media-1a039b278308ac8a44a4.pck",
+        "bytes": 3892580,
+        "sha256": "1a039b278308ac8a44a4b9a7d0ffcd424a8f00ea888bb19cf9e62e82921763dd"
+      },
+      {
+        "file": "world-media-b8b45567f3ca678323b2.pck",
+        "bytes": 3876760,
+        "sha256": "b8b45567f3ca678323b286c1ad1f9dfc1daef9857966d1ddc5ccdbac740e1db7"
+      },
+      {
+        "file": "world-media-3c3bfa2f247a40f39826.pck",
+        "bytes": 2603052,
+        "sha256": "3c3bfa2f247a40f398269fea00525c60217bc7bcf66f35592093484c80efddcb"
+      },
+      {
+        "file": "world-media-a62280f7ad3eb2c6e2da.pck",
+        "bytes": 3813980,
+        "sha256": "a62280f7ad3eb2c6e2daab10c8dbea873c0b39e1087b7f1027b22a5e6e4f7714"
+      },
+      {
+        "file": "world-media-bcb52880dce4c9b1bcce.pck",
+        "bytes": 3570932,
+        "sha256": "bcb52880dce4c9b1bcceeb7149a59e2601fc0afe7bf184a8ca97350e376a75a4"
+      },
+      {
+        "file": "world-media-ffa04b1f675fad7957b7.pck",
+        "bytes": 3373952,
+        "sha256": "ffa04b1f675fad7957b722b55f33a78e2dea33a59a4ac89f04402ac7b92dd1d0"
+      },
+      {
+        "file": "world-media-77d2f07b5d64d7ed1878.pck",
+        "bytes": 3675268,
+        "sha256": "77d2f07b5d64d7ed187846df51934b513634675181eae2128164542b8161b702"
+      },
+      {
+        "file": "world-media-ca7515aa646f37b0d10b.pck",
+        "bytes": 2498944,
+        "sha256": "ca7515aa646f37b0d10b85f54c93f44420a7e0a55e118957abfad6dd32948134"
+      },
+      {
+        "file": "world-media-2329abbc8434130a28cd.pck",
+        "bytes": 2780100,
+        "sha256": "2329abbc8434130a28cd194fcdfe91f55e755bcbdcf7a4f6c475f0d8c97c6bb7"
+      },
+      {
+        "file": "world-media-80108db365e6d58d33a8.pck",
+        "bytes": 2510836,
+        "sha256": "80108db365e6d58d33a871890306eacf732eb52c7680135ec9f7150b585112c0"
+      },
+      {
+        "file": "world-media-623f3027d37b718ab790.pck",
+        "bytes": 2540724,
+        "sha256": "623f3027d37b718ab790057e0d89d4bf9d1486cf7258493556a07fe223d86294"
+      },
+      {
+        "file": "world-media-569fe0e3bb1faf0763f8.pck",
+        "bytes": 2751748,
+        "sha256": "569fe0e3bb1faf0763f8a6edddcaa72dd9796128eacd86e5d418481e575cce35"
+      },
+      {
+        "file": "world-media-c717aeb037fd223587ea.pck",
+        "bytes": 2871620,
+        "sha256": "c717aeb037fd223587eacf9bfe2b9d41bf7c2253de9ca7c1c9ae63b7dae48a4a"
+      },
+      {
+        "file": "world-media-a4ef59386ee4ff52b3f4.pck",
+        "bytes": 3965344,
+        "sha256": "a4ef59386ee4ff52b3f4c3d98b0d3135dae673ceaf32377a98b7196d615d4296"
+      },
+      {
+        "file": "world-media-a4c5d96d38a47abf999f.pck",
+        "bytes": 1271692,
+        "sha256": "a4c5d96d38a47abf999fed606f18b269a7c71478feea8474000bb77c1e1a67b5"
+      }
+    ],
+    "world-shared": [
+      {
+        "file": "world-shared-8c7515e6d8370188c9dd.pck",
+        "bytes": 911368,
+        "sha256": "8c7515e6d8370188c9dd8709c74162d65ab8dc27b221d61d5ffd39dde63c6fe9"
+      }
+    ],
+    "love-base": [
+      {
+        "file": "love-base-d884712432882edcdf22.pck",
+        "bytes": 3910368,
+        "sha256": "d884712432882edcdf22fb6e0eb3082c26a56b9f595df143364912a94fd61def"
+      },
+      {
+        "file": "love-base-ab3753a674c75f022122.pck",
+        "bytes": 3928460,
+        "sha256": "ab3753a674c75f02212267db6f4a17a28289c1a1a778631a99c4ff9ca98c89bb"
+      },
+      {
+        "file": "love-base-c0bfc687f71e9b077ba3.pck",
+        "bytes": 3028752,
+        "sha256": "c0bfc687f71e9b077ba3ac83350f1e964ee958f94d366d220ce0ef0510a8a5f0"
+      },
+      {
+        "file": "love-base-cb8e8c698b1b535a904b.pck",
+        "bytes": 2757824,
+        "sha256": "cb8e8c698b1b535a904b18da5779589df09dd703dd169f080efdf272dd7fbe67"
+      },
+      {
+        "file": "love-base-faf3dc14f769574bcd6c.pck",
+        "bytes": 2702492,
+        "sha256": "faf3dc14f769574bcd6c8c51b7a06051b0fff17718f813a2bd19cf3282485ae6"
+      },
+      {
+        "file": "love-base-62d88a7b1d4d42fb2e15.pck",
+        "bytes": 2676188,
+        "sha256": "62d88a7b1d4d42fb2e153478ff2464ccab81c4632c29dbff0b5424bae6918ec8"
+      },
+      {
+        "file": "love-base-19a156baa85ec988543c.pck",
+        "bytes": 2627764,
+        "sha256": "19a156baa85ec988543c9db5561fdc5f9e63484552e2e56c1948f4968298c66f"
+      },
+      {
+        "file": "love-base-17d184e092bcd64905d1.pck",
+        "bytes": 2759524,
+        "sha256": "17d184e092bcd64905d19939f58d29c3e1ec53d6115fb131bea16c666ee279a5"
+      },
+      {
+        "file": "love-base-7717990255598b4cf9a1.pck",
+        "bytes": 2667572,
+        "sha256": "7717990255598b4cf9a145fa67a7afd1377ad8fb96e4a3ded59c88c234dc8be7"
+      }
+    ]
+  }
+}
