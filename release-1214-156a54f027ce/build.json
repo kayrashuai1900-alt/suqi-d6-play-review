@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-23ab2665c98f",
-  "displayVersion": "12-14 · 急修 D · 来电与续档",
-  "fingerprint": "23ab2665c98f",
-  "sha256": "23ab2665c98ffa8dcd691517fb8bd23327439d8abf46e3e10a439fc9fb7c8bd5",
-  "source": "0e525387319d6ac42e4b52e508d3c37da6423607 + review/love-chapters-1213/overlay",
-  "startupBytes": 16724100,
+  "packageId": "love-chapters-1213-156a54f027ce",
+  "displayVersion": "12-14 · 急修 D2 · 旧存档续玩",
+  "fingerprint": "156a54f027ce",
+  "sha256": "156a54f027ced25c204707e8c9c9576bdb245705c5758e31736ec766d6611caf",
+  "source": "64f42ade6d65572f6a10e38bdcfa0a6a685c06a0 + review/love-chapters-1213/overlay",
+  "startupBytes": 16724724,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/release-1214-23ab2665c98f/",
+  "deliveryPath": "review/preview-staging/release-1214-156a54f027ce/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "677d23c9c097",
-  "parentSHA256": "677d23c9c0972930dc6a303d8f36fea80bdc27766ca8959b5228ffd92e128c35",
-  "parentPackageId": "love-chapters-1213-677d23c9c097",
-  "entryBuild": "A-23ab2665c98f-chapters",
+  "parentFingerprint": "23ab2665c98f",
+  "parentSHA256": "23ab2665c98ffa8dcd691517fb8bd23327439d8abf46e3e10a439fc9fb7c8bd5",
+  "parentPackageId": "love-chapters-1213-23ab2665c98f",
+  "entryBuild": "A-156a54f027ce-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "release-1214-23ab2665c98f",
+  "previewDirectory": "release-1214-156a54f027ce",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1238,5 +1238,15 @@
     "unchangedEntryCount": 375,
     "addedEntries": 0,
     "referenceMapping": "Unchanged from 677d23c9c097"
+  },
+  "legacyResumeD2": {
+    "issueComment": 7687951876,
+    "baseCommit": "64f42ade6d65572f6a10e38bdcfa0a6a685c06a0",
+    "changedStartupPaths": [
+      "hongyuan/player.gd"
+    ],
+    "unchangedEntryCount": 376,
+    "addedEntries": 0,
+    "referenceMapping": "Unchanged from 23ab2665c98f"
   }
 }
