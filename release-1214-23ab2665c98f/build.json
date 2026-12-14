@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-677d23c9c097",
-  "displayVersion": "12-14 · B · 开车提示、背景铺满和静冈换装",
-  "fingerprint": "677d23c9c097",
-  "sha256": "677d23c9c0972930dc6a303d8f36fea80bdc27766ca8959b5228ffd92e128c35",
-  "source": "3fe4982fc1d3fd22f9bb9357d795ce63562b9663 + review/love-chapters-1213/overlay",
-  "startupBytes": 16719988,
+  "packageId": "love-chapters-1213-23ab2665c98f",
+  "displayVersion": "12-14 · 急修 D · 来电与续档",
+  "fingerprint": "23ab2665c98f",
+  "sha256": "23ab2665c98ffa8dcd691517fb8bd23327439d8abf46e3e10a439fc9fb7c8bd5",
+  "source": "0e525387319d6ac42e4b52e508d3c37da6423607 + review/love-chapters-1213/overlay",
+  "startupBytes": 16724100,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/release-1214-677d23c9c097/",
+  "deliveryPath": "review/preview-staging/release-1214-23ab2665c98f/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "b6c1a6890d6b",
-  "parentSHA256": "b6c1a6890d6b37a195f9b1852499f1851d274492e0a25c2bf23d4d010e5674b6",
-  "parentPackageId": "love-chapters-1213-b6c1a6890d6b",
-  "entryBuild": "A-677d23c9c097-chapters",
+  "parentFingerprint": "677d23c9c097",
+  "parentSHA256": "677d23c9c0972930dc6a303d8f36fea80bdc27766ca8959b5228ffd92e128c35",
+  "parentPackageId": "love-chapters-1213-677d23c9c097",
+  "entryBuild": "A-23ab2665c98f-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "release-1214-677d23c9c097",
+  "previewDirectory": "release-1214-23ab2665c98f",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1227,5 +1227,16 @@
     "acceptanceOrder": 7685419973,
     "artSource": "876097954a94555cd7c65aba24983949d2df8b52",
     "referenceMapping": "Unchanged from b6c1a6890d6b"
+  },
+  "callResume1214": {
+    "issueComment": 7686996534,
+    "baseCommit": "0e525387319d6ac42e4b52e508d3c37da6423607",
+    "changedStartupPaths": [
+      "hongyuan/player.gd",
+      "hongyuan/scene_runner.gd"
+    ],
+    "unchangedEntryCount": 375,
+    "addedEntries": 0,
+    "referenceMapping": "Unchanged from 677d23c9c097"
   }
 }
