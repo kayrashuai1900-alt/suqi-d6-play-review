@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-851dc42b8f0d",
-  "displayVersion": "12-14 · 字幕上移与标点折行",
-  "fingerprint": "851dc42b8f0d",
-  "sha256": "851dc42b8f0d77773eae82364b493c57ca44042f92f7676d15bda52da9a17e93",
-  "source": "e4ec9a0617f5b59e6eac888e7f9b357b1fa1a36f + review/love-chapters-1213/overlay",
-  "startupBytes": 16118016,
+  "packageId": "love-chapters-1213-b6c1a6890d6b",
+  "displayVersion": "12-14 · 急修 A · 静冈登船和来电分屏",
+  "fingerprint": "b6c1a6890d6b",
+  "sha256": "b6c1a6890d6b37a195f9b1852499f1851d274492e0a25c2bf23d4d010e5674b6",
+  "source": "35d6539250a3e67fa64771f1a9e85ae665177703 + review/love-chapters-1213/overlay",
+  "startupBytes": 16119632,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/release-1214-851dc42b8f0d/",
+  "deliveryPath": "review/preview-staging/release-1214-b6c1a6890d6b/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "4152be0681aa",
-  "parentSHA256": "4152be0681aa9ebfe5f757ae7640e4c545607e2bb4f0c4438e703a68768fead4",
-  "parentPackageId": "love-chapters-1213-4152be0681aa",
-  "entryBuild": "A-851dc42b8f0d-chapters",
+  "parentFingerprint": "851dc42b8f0d",
+  "parentSHA256": "851dc42b8f0d77773eae82364b493c57ca44042f92f7676d15bda52da9a17e93",
+  "parentPackageId": "love-chapters-1213-851dc42b8f0d",
+  "entryBuild": "A-b6c1a6890d6b-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "release-1214-851dc42b8f0d",
+  "previewDirectory": "release-1214-b6c1a6890d6b",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1199,5 +1199,14 @@
     ],
     "unchangedEntryCount": 371,
     "referenceMapping": "Unchanged from 4152be0681aa"
+  },
+  "boardingCall1214": {
+    "issueComment": 7684587126,
+    "baseCommit": "35d6539250a3e67fa64771f1a9e85ae665177703",
+    "changedStartupPaths": [
+      "hongyuan/scene_runner.gd"
+    ],
+    "unchangedEntryCount": 374,
+    "referenceMapping": "Unchanged from 851dc42b8f0d"
   }
 }
