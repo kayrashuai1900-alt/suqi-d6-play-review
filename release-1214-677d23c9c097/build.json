@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-b6c1a6890d6b",
-  "displayVersion": "12-14 · 急修 A · 静冈登船和来电分屏",
-  "fingerprint": "b6c1a6890d6b",
-  "sha256": "b6c1a6890d6b37a195f9b1852499f1851d274492e0a25c2bf23d4d010e5674b6",
-  "source": "35d6539250a3e67fa64771f1a9e85ae665177703 + review/love-chapters-1213/overlay",
-  "startupBytes": 16119632,
+  "packageId": "love-chapters-1213-677d23c9c097",
+  "displayVersion": "12-14 · B · 开车提示、背景铺满和静冈换装",
+  "fingerprint": "677d23c9c097",
+  "sha256": "677d23c9c0972930dc6a303d8f36fea80bdc27766ca8959b5228ffd92e128c35",
+  "source": "3fe4982fc1d3fd22f9bb9357d795ce63562b9663 + review/love-chapters-1213/overlay",
+  "startupBytes": 16719988,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/release-1214-b6c1a6890d6b/",
+  "deliveryPath": "review/preview-staging/release-1214-677d23c9c097/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "851dc42b8f0d",
-  "parentSHA256": "851dc42b8f0d77773eae82364b493c57ca44042f92f7676d15bda52da9a17e93",
-  "parentPackageId": "love-chapters-1213-851dc42b8f0d",
-  "entryBuild": "A-b6c1a6890d6b-chapters",
+  "parentFingerprint": "b6c1a6890d6b",
+  "parentSHA256": "b6c1a6890d6b37a195f9b1852499f1851d274492e0a25c2bf23d4d010e5674b6",
+  "parentPackageId": "love-chapters-1213-b6c1a6890d6b",
+  "entryBuild": "A-677d23c9c097-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "release-1214-b6c1a6890d6b",
+  "previewDirectory": "release-1214-677d23c9c097",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1208,5 +1208,24 @@
     ],
     "unchangedEntryCount": 374,
     "referenceMapping": "Unchanged from 851dc42b8f0d"
+  },
+  "driveFillOutfit1214": {
+    "issueComment": 7684587126,
+    "baseCommit": "3fe4982fc1d3fd22f9bb9357d795ce63562b9663",
+    "changedStartupPaths": [
+      "hongyuan/assets/wardrobe/ayu-yukata-384x832.png",
+      "hongyuan/assets/wardrobe/toretto-jinbei-384x832.png",
+      "hongyuan/copy.json",
+      "hongyuan/games/drive.gd",
+      "hongyuan/games/finale.gd",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/chapter_settlement.gd",
+      "hongyuan/ui/love_hud.gd"
+    ],
+    "unchangedEntryCount": 369,
+    "addedEntries": 2,
+    "acceptanceOrder": 7685419973,
+    "artSource": "876097954a94555cd7c65aba24983949d2df8b52",
+    "referenceMapping": "Unchanged from b6c1a6890d6b"
   }
 }
