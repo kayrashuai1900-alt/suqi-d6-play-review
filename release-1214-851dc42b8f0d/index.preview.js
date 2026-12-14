@@ -22,6 +22,6 @@
         return fetchAsset(resource, options);
     };
     window.suqiPreview = Object.freeze({
-        checkpointKey: 'hongyuan_friends_preview_street_78a7956d9512_save.json',
+        checkpointKey: 'hongyuan_friends_save.json',
     });
 })();

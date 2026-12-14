@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-78a7956d9512",
-  "displayVersion": "12-13 · 顶部旁白渐隐",
-  "fingerprint": "78a7956d9512",
-  "sha256": "78a7956d951225b96e12081d76bfc159a6fde25e03062a3d17ddecc8ae5267cb",
-  "source": "7dd81659fe28859fe091efed1fe83d1724d98c49 + review/love-chapters-1213/overlay",
-  "startupBytes": 16115504,
+  "packageId": "love-chapters-1213-851dc42b8f0d",
+  "displayVersion": "12-14 · 字幕上移与标点折行",
+  "fingerprint": "851dc42b8f0d",
+  "sha256": "851dc42b8f0d77773eae82364b493c57ca44042f92f7676d15bda52da9a17e93",
+  "source": "e4ec9a0617f5b59e6eac888e7f9b357b1fa1a36f + review/love-chapters-1213/overlay",
+  "startupBytes": 16118016,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/preview-1213-chapters-78a7956d9512/",
+  "deliveryPath": "review/preview-staging/release-1214-851dc42b8f0d/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "80810d6b9bf9",
-  "parentSHA256": "80810d6b9bf9f52e749c5851547b49f1573958e03fddb7fc4af45ab92f4288df",
-  "parentPackageId": "love-chapters-1213-80810d6b9bf9",
-  "entryBuild": "A-78a7956d9512-chapters",
+  "parentFingerprint": "4152be0681aa",
+  "parentSHA256": "4152be0681aa9ebfe5f757ae7640e4c545607e2bb4f0c4438e703a68768fead4",
+  "parentPackageId": "love-chapters-1213-4152be0681aa",
+  "entryBuild": "A-851dc42b8f0d-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "preview-1213-chapters-78a7956d9512",
+  "previewDirectory": "release-1214-851dc42b8f0d",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1155,5 +1155,49 @@
     ],
     "unchangedEntryCount": 371,
     "referenceMapping": "Unchanged from 80810d6b9bf9"
+  },
+  "captionWrap1213": {
+    "issueComment": 7675160771,
+    "baseCommit": "cb87dc648853d94c298a677a592bc808c96ffd21",
+    "changedStartupPaths": [
+      "hongyuan/ui/story_caption_base.gd"
+    ],
+    "unchangedEntryCount": 374,
+    "referenceMapping": "Unchanged from 78a7956d9512"
+  },
+  "captionBook1214": {
+    "issueComment": 7675803359,
+    "baseCommit": "0594526d8aaa9a1568b1d8a53ed6bf4b1c3ccc94",
+    "changedStartupPaths": [
+      "hongyuan/games/care.gd",
+      "hongyuan/games/drive.gd",
+      "hongyuan/games/finale.gd",
+      "hongyuan/games/fireworks.gd",
+      "hongyuan/games/photo.gd",
+      "hongyuan/games/registration.gd",
+      "hongyuan/games/ringtoss.gd",
+      "hongyuan/games/song.gd",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/book_desk.gd",
+      "hongyuan/ui/chapter_book.gd",
+      "hongyuan/ui/love_hud.gd",
+      "hongyuan/ui/opening_book.gd",
+      "hongyuan/ui/story_caption_base.gd",
+      "hongyuan/ui/story_transition.gd"
+    ],
+    "unchangedEntryCount": 360,
+    "referenceMapping": "Unchanged from b41d24a366dc"
+  },
+  "captionLift1214": {
+    "issueComment": 7683178015,
+    "baseCommit": "e4ec9a0617f5b59e6eac888e7f9b357b1fa1a36f",
+    "changedStartupPaths": [
+      "hongyuan/player.gd",
+      "hongyuan/ui/chapter_book.gd",
+      "hongyuan/ui/story_caption.gd",
+      "hongyuan/ui/story_caption_base.gd"
+    ],
+    "unchangedEntryCount": 371,
+    "referenceMapping": "Unchanged from 4152be0681aa"
   }
 }
