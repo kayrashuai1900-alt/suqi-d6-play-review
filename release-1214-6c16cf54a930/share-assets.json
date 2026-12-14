@@ -1,0 +1,254 @@
+{
+  "base": "6c08433726819f1611d3c152f7365831eee0a3aa",
+  "baseGame": "1e93d3b9f96cd0d4ff0e3e07233f24ac7795b09cb23e7e470d425be5e4340527",
+  "url": "https://sqzqy.ayu.thinkinggyro.com/",
+  "assets": [
+    {
+      "id": "P1",
+      "name": "index.completion-poster-p1-3fda3fd438cd.png",
+      "out": "index.completion-poster-p1-2c51be1a9c75.png",
+      "current": true,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "a50c93955977815ac6a63e64991916f9fcc476fb",
+      "hash": "2c51be1a9c75d5253b5f5d14a880707de03705875a0ea03c06c8d8e6b7458e4f",
+      "rect": [
+        765,
+        1242,
+        913,
+        1390
+      ],
+      "diff": 8896,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "P2",
+      "name": "index.completion-poster-p2-fd706a546a4f.png",
+      "out": "index.completion-poster-p2-c3e8caf0c568.png",
+      "current": true,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "ec1dab787fa9bd283f785e624f5e18f2af0165e8",
+      "hash": "c3e8caf0c568a385753429710481dc847adab6da77c8a1a3ad38f9b9680c2cb2",
+      "rect": [
+        864,
+        1246,
+        1012,
+        1394
+      ],
+      "diff": 8896,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "P3",
+      "name": "index.completion-poster-p3-5be4b52c287c.png",
+      "out": "index.completion-poster-p3-4779a97671b2.png",
+      "current": true,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "f572f2200e433d874cf062dd04b75afe035e8527",
+      "hash": "4779a97671b2bc1ae7bb70bc131bf4f546e936a3a2b00a8c52108de5710c61e5",
+      "rect": [
+        806,
+        1180,
+        954,
+        1328
+      ],
+      "diff": 8896,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "P4",
+      "name": "index.completion-poster-p4-ef741ea969b5.png",
+      "out": "index.completion-poster-p4-ba60106bfba2.png",
+      "current": true,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "02ed9f4a06aecdc07e9470bc20918e9b95d01f62",
+      "hash": "ba60106bfba26792ca4b16a0f7d7499ba24dd6caa3b14114539c40dcbee7c3fb",
+      "rect": [
+        858,
+        1166,
+        1006,
+        1314
+      ],
+      "diff": 8896,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "P5",
+      "name": "index.completion-poster-p5-8f8ad0ae0bb9.png",
+      "out": "index.completion-poster-p5-d53e0f1a1e05.png",
+      "current": true,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "40fd102e78a209cd28376496e609cb61fa139412",
+      "hash": "d53e0f1a1e05eb5b1c582e69e1230eafbaf4619212c8900e8605dc9e203eebf2",
+      "rect": [
+        858,
+        1208,
+        1006,
+        1356
+      ],
+      "diff": 8896,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "QR",
+      "name": "index.friends-qr.png",
+      "out": "index.friends-qr-bd46012e8824.png",
+      "current": false,
+      "width": 900,
+      "height": 900,
+      "sourceBlob": "a3e1752ec0ee06c310b89020713c9c1c74f040fe",
+      "hash": "bd46012e8824af2caa139491e5b20df264b787189f70a5c2e2996ca30bd704d5",
+      "rect": [
+        80,
+        80,
+        820,
+        820
+      ],
+      "diff": 222400,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-1a93a042cd70",
+      "name": "index.completion-poster-1a93a042cd70.png",
+      "out": "index.completion-poster-7a9eb9c2ff03.png",
+      "current": false,
+      "width": 1080,
+      "height": 1440,
+      "sourceBlob": "05d8717c4ea110842dc403dfa4e28f88c81c4d79",
+      "hash": "7a9eb9c2ff035b114c7ff87431fd12b07d370a9821fe2b33ed3b5c8d54bafeaa",
+      "rect": [
+        816,
+        1167,
+        996,
+        1347
+      ],
+      "diff": 16531,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-deaf9fdcbb93",
+      "name": "index.completion-poster-deaf9fdcbb93.png",
+      "out": "index.completion-poster-d10ce9517b08.png",
+      "current": false,
+      "width": 1080,
+      "height": 1440,
+      "sourceBlob": "3770dc3d958323e10fc35cc14a59c8ad4c26ec68",
+      "hash": "d10ce9517b08128c06b87e9300a1594635b1717c93713606c55418228f2bed13",
+      "rect": [
+        816,
+        1167,
+        996,
+        1347
+      ],
+      "diff": 16531,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-p1-31b61b582ac5",
+      "name": "index.completion-poster-p1-31b61b582ac5.png",
+      "out": "index.completion-poster-p1-e98c075afdd8.png",
+      "current": false,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "0f4c2a0849cf6707eb698d1291399a09b60e6ecd",
+      "hash": "e98c075afdd8e106c409171698ce84752b026cafe3ed4bce88935d81ff890f2a",
+      "rect": [
+        751,
+        1229,
+        927,
+        1402
+      ],
+      "diff": 28805,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-p2-aee5754d1f34",
+      "name": "index.completion-poster-p2-aee5754d1f34.png",
+      "out": "index.completion-poster-p2-629d9bb97ca2.png",
+      "current": false,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "2b65b2cd9c772273c06f64a36aa7b5a9ccc0cb11",
+      "hash": "629d9bb97ca2031b67eb8eaa76d20a00153b74a53ceb80cf4fd23717e484d01d",
+      "rect": [
+        851,
+        1233,
+        1024,
+        1407
+      ],
+      "diff": 29032,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-p3-2a4e6b86658d",
+      "name": "index.completion-poster-p3-2a4e6b86658d.png",
+      "out": "index.completion-poster-p3-d6718afffd29.png",
+      "current": false,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "24cda27465a9b424c97e872d03da87d7daf37dfa",
+      "hash": "d6718afffd29c3c9fd10d38379711936f1aaaea46d4279796e00391953867400",
+      "rect": [
+        786,
+        1160,
+        974,
+        1350
+      ],
+      "diff": 34325,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-p4-f119cba82675",
+      "name": "index.completion-poster-p4-f119cba82675.png",
+      "out": "index.completion-poster-p4-021a2884da10.png",
+      "current": false,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "a2fd6d7d6b08b6e49f5efa89826583886563d51e",
+      "hash": "021a2884da108075e57be31cecc9929dafe298b730f75d68da752714afd66224",
+      "rect": [
+        839,
+        1146,
+        1026,
+        1336
+      ],
+      "diff": 33650,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    },
+    {
+      "id": "old-p5-b3e45e8cd125",
+      "name": "index.completion-poster-p5-b3e45e8cd125.png",
+      "out": "index.completion-poster-p5-79489e8d62ea.png",
+      "current": false,
+      "width": 1086,
+      "height": 1448,
+      "sourceBlob": "72d4d73e3d001a24253c2176f97c48c08ec4e9eb",
+      "hash": "79489e8d62ea62d1ed2d0cda211657c72380a3cfdd5653eaf6cbcb1609f4d86d",
+      "rect": [
+        839,
+        1189,
+        1025,
+        1378
+      ],
+      "diff": 33555,
+      "outside": 0,
+      "decoded": "https://sqzqy.ayu.thinkinggyro.com/"
+    }
+  ]
+}

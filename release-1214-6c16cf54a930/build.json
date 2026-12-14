@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-1e93d3b9f96c",
-  "displayVersion": "12-14 · C · 序章与人物气泡",
+  "packageId": "love-chapters-1213-6c16cf54a930",
+  "displayVersion": "12-14 · F · 分享短网址",
   "fingerprint": "1e93d3b9f96c",
   "sha256": "1e93d3b9f96cd0d4ff0e3e07233f24ac7795b09cb23e7e470d425be5e4340527",
-  "source": "e6289aa7de2cefd27db77544e6be1a76fade2783 + review/love-chapters-1213/overlay",
+  "source": "suqi-d6-play-review@6c08433726819f1611d3c152f7365831eee0a3aa",
   "startupBytes": 16728036,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/release-1214-1e93d3b9f96c/",
+  "deliveryPath": "review/preview-staging/release-1214-6c16cf54a930/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -261,10 +261,10 @@
       "deskLayer": "waiting for separate art verification"
     }
   },
-  "parentFingerprint": "156a54f027ce",
-  "parentSHA256": "156a54f027ced25c204707e8c9c9576bdb245705c5758e31736ec766d6611caf",
-  "parentPackageId": "love-chapters-1213-156a54f027ce",
-  "entryBuild": "A-1e93d3b9f96c-chapters",
+  "parentFingerprint": "1e93d3b9f96c",
+  "parentSHA256": "1e93d3b9f96cd0d4ff0e3e07233f24ac7795b09cb23e7e470d425be5e4340527",
+  "parentPackageId": "love-chapters-1213-1e93d3b9f96c",
+  "entryBuild": "F-6c16cf54a930-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "release-1214-1e93d3b9f96c",
+  "previewDirectory": "release-1214-6c16cf54a930",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1261,5 +1261,46 @@
     "unchangedEntryCount": 373,
     "addedEntries": 0,
     "referenceMapping": "Unchanged from 156a54f027ce"
+  },
+  "releaseFingerprint": "6c16cf54a930",
+  "releaseSHA256": "6c16cf54a930b0b0615543b5075bc15a22b6d37ca657cc132697b40b63eb7a6a",
+  "shareF1214": {
+    "issues": [
+      7690629761,
+      7690678314,
+      7690858028
+    ],
+    "dataFriends": "https://sqzqy.ayu.thinkinggyro.com/",
+    "standalone": "index.friends-qr-bd46012e8824.png",
+    "posters": [
+      {
+        "id": 2,
+        "url": "index.completion-poster-p2-c3e8caf0c568.png"
+      },
+      {
+        "id": 3,
+        "url": "index.completion-poster-p3-4779a97671b2.png"
+      },
+      {
+        "id": 4,
+        "url": "index.completion-poster-p4-ba60106bfba2.png"
+      },
+      {
+        "id": 5,
+        "url": "index.completion-poster-p5-d53e0f1a1e05.png"
+      },
+      {
+        "id": 1,
+        "url": "index.completion-poster-p1-2c51be1a9c75.png"
+      }
+    ],
+    "manifest": "share-assets.json",
+    "baseRelease": "release-1214-1e93d3b9f96c",
+    "unchangedStartup": "release-1214-6c16cf54a930/love-1e93d3b9f96c.pck",
+    "siteEntries": {
+      "suqi-packs-sw.js": "d1e44652275d33510be99081a1bb140f465b2fd5bee52d773af09189dd84b677",
+      "index.html": "4cb3375abd3e661888eede73b02e09d489bf18047552d2a013439fbedb36bc1c",
+      "friends.html": "9bd9d68cefd5f620c1a63c47c230bf67fe2d9d59ee2b9c14d2cd8e9b65265b1d"
+    }
   }
 }
