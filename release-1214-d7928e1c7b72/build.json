@@ -1,12 +1,12 @@
 {
-  "packageId": "love-chapters-1213-6c16cf54a930",
-  "displayVersion": "12-14 · F · 分享短网址",
-  "fingerprint": "1e93d3b9f96c",
-  "sha256": "1e93d3b9f96cd0d4ff0e3e07233f24ac7795b09cb23e7e470d425be5e4340527",
-  "source": "suqi-d6-play-review@6c08433726819f1611d3c152f7365831eee0a3aa",
-  "startupBytes": 16728036,
+  "packageId": "love-chapters-1213-d7928e1c7b72",
+  "displayVersion": "12-14 · G · 生日来电与轻点继续",
+  "fingerprint": "d7928e1c7b72",
+  "sha256": "d7928e1c7b72ae507d0d6125be69afbdef449fea151007ab23612b23bb2239fe",
+  "source": "suqi-d6-play-review@83af40c + review/love-chapters-1213/overlay",
+  "startupBytes": 16729412,
   "packs": 186,
-  "deliveryPath": "review/preview-staging/release-1214-6c16cf54a930/",
+  "deliveryPath": "review/preview-staging/release-1214-d7928e1c7b72/",
   "targetBranch": "review/love-chapters-1213",
   "entry": "friends.html",
   "sources": {
@@ -263,8 +263,8 @@
   },
   "parentFingerprint": "1e93d3b9f96c",
   "parentSHA256": "1e93d3b9f96cd0d4ff0e3e07233f24ac7795b09cb23e7e470d425be5e4340527",
-  "parentPackageId": "love-chapters-1213-1e93d3b9f96c",
-  "entryBuild": "F-6c16cf54a930-chapters",
+  "parentPackageId": "love-chapters-1213-6c16cf54a930",
+  "entryBuild": "G-d7928e1c7b72-chapters",
   "reviewOnly": true,
   "integration1207": {
     "workOrder": 7476538103,
@@ -1102,7 +1102,7 @@
     "cover": "lossy WebP q85, exact alpha; original preserved in parent",
     "noArtEdits": true
   },
-  "previewDirectory": "release-1214-6c16cf54a930",
+  "previewDirectory": "release-1214-d7928e1c7b72",
   "reusedSiteFiles": 165,
   "deployed": false,
   "chapterOrder1213": {
@@ -1262,8 +1262,8 @@
     "addedEntries": 0,
     "referenceMapping": "Unchanged from 156a54f027ce"
   },
-  "releaseFingerprint": "6c16cf54a930",
-  "releaseSHA256": "6c16cf54a930b0b0615543b5075bc15a22b6d37ca657cc132697b40b63eb7a6a",
+  "releaseFingerprint": "d7928e1c7b72",
+  "releaseSHA256": "d7928e1c7b72ae507d0d6125be69afbdef449fea151007ab23612b23bb2239fe",
   "shareF1214": {
     "issues": [
       7690629761,
@@ -1302,5 +1302,22 @@
       "index.html": "4cb3375abd3e661888eede73b02e09d489bf18047552d2a013439fbedb36bc1c",
       "friends.html": "9bd9d68cefd5f620c1a63c47c230bf67fe2d9d59ee2b9c14d2cd8e9b65265b1d"
     }
+  },
+  "continueG1214": {
+    "issueComment": 7694946121,
+    "baseRelease": "release-1214-6c16cf54a930",
+    "changedStartupPaths": [
+      "hongyuan/games/desk_intro.gd",
+      "hongyuan/scene_runner.gd",
+      "hongyuan/ui/love_hud.gd",
+      "project.binary"
+    ],
+    "unchangedEntryCount": 373,
+    "siteEntries": {
+      "index.html": "586d0901cc87400f22ef964d35ba3830f7ed420f894e23df539cf4d2a2e3de8e"
+    },
+    "checkpointKey": "hongyuan_friends_save.json",
+    "shared": "https://sqzqy.ayu.thinkinggyro.com/",
+    "baseIndexBlob": "da61836ba1068d9e65a09a985e51dca86ce12860"
   }
 }
